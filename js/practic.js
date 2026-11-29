@@ -2612,3 +2612,62 @@
 // console.log(getAffordableProducts(products, 20));
 // // []
 
+
+// const orders = [
+//   { id: 1, customer: "Anna", price: 500, status: "pending" },
+//   { id: 2, customer: "John", price: 300, status: "shipped" },
+//   { id: 3, customer: "Kate", price: 800, status: "pending" },
+//   { id: 4, customer: "Mike", price: 200, status: "delivered" }
+// ];
+
+// const updateOrderStatus = (orders, orderId, newStatus) =>{
+// return orders
+
+// .map((item)=>{
+//   if (item.id === orderId) {
+//      return{
+// ...item,
+// status: newStatus
+//     }
+//   } else {
+//     return item
+//   }
+   
+// })
+
+// };
+// console.log(updateOrderStatus(orders, 3, "shipped"));
+
+
+
+const orders = [
+  { id: 1, price: 500, status: "completed" },
+  { id: 2, price: 300, status: "cancelled" },
+  { id: 3, price: 800, status: "completed" },
+  { id: 4, price: 200, status: "pending" },
+  { id: 5, price: 400, status: "completed" }
+];
+const getOrderStats = (orders) =>{
+
+  
+const completedOrders = orders
+.filter((item)=> item.status === "completed")
+const totalOrders = completedOrders.length;
+const totalRevenue = completedOrders.reduce((total,price)=>  total + price.price,0);
+const orderIds = completedOrders.map((item)=> item.id)
+
+
+return {
+    totalOrders: totalOrders,
+    totalRevenue: totalRevenue,
+    orderIds: orderIds,
+
+
+
+}
+
+}
+
+
+
+console.log(getOrderStats(orders));

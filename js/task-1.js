@@ -674,3 +674,100 @@
 // //   { id: 3, name: "Monitor", price: 300, stock: 3, totalValue: 900 },
 // //   { id: 4, name: "Keyboard", price: 100, stock: 8, totalValue: 800 }
 // // ]
+/* Task-30 */
+
+// Є масив товарів у кошику:
+
+// const cart = [
+//   { id: 1, name: "Laptop", quantity: 2, stock: 5 },
+//   { id: 2, name: "Mouse", quantity: 3, stock: 2 },
+//   { id: 3, name: "Monitor", quantity: 1, stock: 4 },
+//   { id: 4, name: "Keyboard", quantity: 5, stock: 3 }
+// ];
+
+// Напишіть функцію validateCart(cart),
+// яка перевіряє, чи можна оформити замовлення.
+//
+// quantity — кількість товару, яку хоче купити користувач.
+// stock — кількість товару на складі.
+//
+// Функція повинна знаходити всі товари,
+// у яких quantity більше за stock.
+//
+// Функція повинна повертати об'єкт із двома властивостями:
+//
+// canCheckout — true, якщо всіх товарів достатньо,
+// або false, якщо хоча б одного товару недостатньо.
+//
+// unavailableProducts — масив назв товарів,
+// яких недостатньо на складі.
+//
+// Початковий масив змінювати не можна.
+//
+// Приклад:
+// validateCart(cart);
+//
+// Результат:
+// {
+//   canCheckout: false,
+//   unavailableProducts: ["Mouse", "Keyboard"]
+// }
+//
+// Якщо всіх товарів достатньо:
+// {
+//   canCheckout: true,
+//   unavailableProducts: []
+// }
+
+
+// const cart = [
+//   { id: 1, name: "Laptop", quantity: 2, stock: 5 },
+//   { id: 2, name: "Mouse", quantity: 3, stock: 2 },
+//   { id: 3, name: "Monitor", quantity: 1, stock: 4 },
+//   { id: 4, name: "Keyboard", quantity: 5, stock: 3 }
+// ];
+
+
+// const validateCart = (cart)=>{ 
+
+// const carts =  cart
+
+
+// .filter((item1)=> item1.quantity > item1.stock)
+// .map((item)=> item.name)
+// return {
+//      canCheckout: carts.length === 0,
+//      unavailableProducts: carts
+// }
+
+// }
+
+
+
+// console.log(validateCart(cart));
+
+// // {
+// //   canCheckout: false,
+// //   unavailableProducts: ["Mouse", "Keyboard"]
+// // }
+
+
+// const users = [
+//   { id: 1, name: "Anna", isVerified: true },
+//   { id: 2, name: "John", isVerified: false },
+//   { id: 3, name: "Kate", isVerified: true },
+//   { id: 4, name: "Mike", isVerified: false }
+// ];
+// const checkUsers = (users) =>{
+// const allVerified = users
+// .filter((item)=> item.isVerified === false)
+// .map((item)=> item.name)
+// return {
+//     allVerified: allVerified.length === 0,
+//      unverifiedCount: allVerified.length,
+//      unverifiedNames: allVerified
+// }
+// }
+
+
+// console.log(checkUsers(users));
