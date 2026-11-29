@@ -2,34 +2,26 @@
 // Збережіть введене значення у змінну number.
 // Перевірте, чи дорівнює змінна number числу 10:
 //    Якщо так – виведіть повідомлення 'Вірно' у alert().
-//    Якщо ні – виведіть 'Невірно'. 
+//    Якщо ні – виведіть 'Невірно'.
 
-// Підказка: prompt завжди повертає рядок (String), тому перед перевіркою  
+// Підказка: prompt завжди повертає рядок (String), тому перед перевіркою
 // перетворіть значення на число за допомогою Number().
-
-
 
 // const number = Number(prompt(10));
 // if (number ===  10) {
 //     alert('Вірно');
-    
+
 // } else {
 //     alert('не вірно');
-    
-// }
 
+// }
 
 // Написати функцію getUserInfo, яка приймає ім'я та вік користувача і повертає інформацію про нього у вигляді рядка.
 
 // function getUserInfo(name, age){
 // return `${name} is ${age} years old.`
 
-
-
 // }
-
-
-
 
 // console.log(getUserInfo('Anna', 25))
 // // 'Anna is 25 years old.'
@@ -37,34 +29,26 @@
 // console.log(getUserInfo('John', 30))
 // // 'John is 30 years old.'
 
-
 // Написати функцію convertMinutesToSeconds, яка приймає кількість хвилин і повертає кількість секунд.
 // function convertMinutesToSeconds(minute){
 
 //     const totalMinute = minute * 60;
 //     return totalMinute
 
-
-
 // }
-
 
 // console.log(convertMinutesToSeconds(1)) // 60
 // console.log(convertMinutesToSeconds(5)) // 300
 // console.log(convertMinutesToSeconds(10)) // 600
-
-
 
 // Написати функцію getProductCount, яка приймає рядок із кількістю товарів та повертає ціле число.
 // function getProductCount(count){
 //    return parseInt(count);
 // }
 
-
 // console.log(getProductCount('15 items')) // 15
 // console.log(getProductCount('8 products')) // 8
 // console.log(getProductCount('100 pieces')) // 100
-
 
 // Написати функцію sumStrings, яка приймає два рядки з цілими числами, перетворює їх на числа та повертає суму.
 
@@ -81,28 +65,18 @@
 // return `Hello ${name || "Guest"}!`
 // }
 
-
-
-
 // console.log(greet('Anna')) // 'Hello, Anna!'
 // console.log(greet('Max')) // 'Hello, Max!'
 // console.log(greet()) // 'Hello, Guest!
-
-
 
 // Написати функцію getPurchaseInfo, яка приймає назву товару, його ціну та кількість. Функція повинна повертати рядок із загальною вартістю покупки.
 
 // const getPurchaseInfo = (name, price, quantyti) =>{
 
-
 // const totalPrice = price * quantyti;
 // return `You bought ${quantyti} ${name}(s). Total: ${totalPrice}  USD.`
 
-
 // }
-
-
-
 
 // console.log(getPurchaseInfo('Book', 20, 3))
 // // 'You bought 3 Book(s). Total: 60 USD.'
@@ -110,11 +84,8 @@
 // console.log(getPurchaseInfo('Pen', 5, 4))
 // // 'You bought 4 Pen(s). Total: 20 USD.'
 
-
 /*Task-1*/
 // Написати функцію getAverageGrade, яка приймає три оцінки та повертає середній бал, округлений до двох знаків після коми.
-
-
 
 // function getAverageGrade(n1, n2, n3) {
 //     const total = n1 + n2 + n3;
@@ -122,34 +93,22 @@
 //     return totalAveraga.toFixed(2);
 // }
 
-
 // console.log(getAverageGrade(10, 9, 8)); // '9.00'
 // console.log(getAverageGrade(12, 10, 9)); // '10.33'
 // console.log(getAverageGrade(7, 8, 10)); // '8.33'
-
-
-
-
 
 // const convertToUah = (summ, convert) =>{
 // const totalPrice = summ * convert;
 // return totalPrice.toFixed(2)
 // };
 
-
 // console.log(convertToUah(10.5, 41.25)) // '433.13'
 // console.log(convertToUah(20, 40.5)) // '810.00'
 // console.log(convertToUah(15.75, 42)) // '661.50'
 
-
-
-
 // const getRandomLetter =(words) =>{
 
-
-
 // return words[Math.round(Math.random()  * words.length)];
-
 
 // }
 
@@ -157,28 +116,18 @@
 // console.log(getRandomLetter('Привіт')) // наприклад, 'в'
 // console.log(getRandomLetter('Компьютер')) // наприклад, 'п'
 
-
-
-
 // const createProfile = (name, secondName, dateYear) => {
-
 
 // const lengthName = name.replace(","," ") + secondName.replace("", " ");
 // const yearOld =  2026 - dateYear;
 // const random = Math.round(Math.random() * 8999 + 1000);
 
-
 // return `Профіль: ${lengthName}. Вік: ${yearOld}. ID: ${random}.`
 
 // }
 
-
-
-
-
 // console.log(createProfile('Андрій', 'Коваленко', 2000))
 // // 'Профіль: Андрій Коваленко. Вік: 26. ID: 5831. Довжина імені: 16.'
-
 
 // console.log(createProfile('Марія', 'Шевченко', 1998))
 // // 'Профіль: Марія Шевченко. Вік: 28. ID: 1942. Довжина імені: 15.
@@ -186,7 +135,6 @@
 // const getCandyOrder = (price, onePrice, many) => {
 // let totalPrice =  price * onePrice;
 // let change =  many - totalPrice;
-
 
 // return `Вартість: ${totalPrice.toFixed(2)} грн. Решта: ${change.toFixed(2)} грн.`
 // };
@@ -196,15 +144,11 @@
 // console.log(getCandyOrder(7.25, 4, 50))
 // 'Вартість: 29.00 грн. Решта: 21.00 грн.'
 
-
-
-
 // const calculateDiscount = (price, firstdDiscounds, secondDiscounds) =>{
 // const maxDiscount = Math.max(firstdDiscounds, secondDiscounds);
 // const mathMax = maxDiscount * price / 100;
 // const priceDiscount  = price - mathMax;
 // return `Початкова ціна: ${price.toFixed(2)} грн. Кінцева ціна: ${priceDiscount.toFixed(2)} грн. Економія: ${mathMax.toFixed(2)} грн.`
-
 
 //  };
 
@@ -213,12 +157,7 @@
 // console.log(calculateDiscount(500, 15, 10))
 // 'Початкова ціна: 500.00 грн. Кінцева ціна: 425.00 грн. Економія: 75.00 грн.'
 
-
-
-
-
 // const calculateMonthlyExpenses = (priceFood, transport, comunalka, holidays) =>{
-
 
 // const totalPriceForLife = priceFood + transport + comunalka + holidays;
 
@@ -234,8 +173,6 @@
 // console.log(calculateMonthlyExpenses(4000, 3000, 2000, 1000))
 // 'Витрати: 10000.00 грн. На день: 333.33 грн. Найбільша категорія: 4000.00 грн.'
 
-
-
 /*Task-16*/
 // Напишіть функцію findCommonElements(arr1, arr2),
 // яка знаходить елементи, що є одночасно
@@ -248,30 +185,22 @@
 //
 // Результат: [3, 4]
 
+// const findCommonElements = (arr1, arr2) =>{
+// let result = []
+// for (const item1 of arr1) {
+//     for (const item2 of arr2) {
+//         if (item1 === item2) {
+//            result.push(item2)
+//         }
+//     }
 
+// }
 
-const findCommonElements = (arr1, arr2) =>{
-let result = []
-for (const item1 of arr1) {
-    for (const item2 of arr2) {
-        if (item1 === item2) {
-           result.push(item2)
-        }
-    }
-    
-}
+// return(result)
 
-return(result)
+// };
 
-};
-
-
- 
-console.log( findCommonElements([1, 2, 3, 4], [3, 4, 5, 6]));
-
-
-
-
+// console.log( findCommonElements([1, 2, 3, 4], [3, 4, 5, 6]));
 
 /*Task-17*/
 // Напишіть функцію getAllMatches(array),
@@ -297,25 +226,23 @@ console.log( findCommonElements([1, 2, 3, 4], [3, 4, 5, 6]));
 // Команда не може грати сама із собою.
 // Матчі у зворотному порядку вважаються однаковими.
 
-const getAllMatches = (array) => {
-  let result = [];
+// const getAllMatches = (array) => {
+//   let result = [];
 
-  for (const item of array) {
-    for (const team of array) {
-      if (item !== team) {
-        if (!result.includes(`${team} - ${item}`)) {
-          result.push(`${item} - ${team}`);
-        }
-      }
-    }
-  }
+//   for (const item of array) {
+//     for (const team of array) {
+//       if (item !== team) {
+//         if (!result.includes(`${team} - ${item}`)) {
+//           result.push(`${item} - ${team}`);
+//         }
+//       }
+//     }
+//   }
 
-  return result;
-};
+//   return result;
+// };
 
-console.log( getAllMatches(["Барселона", "Реал", "Ліверпуль", "Баварія"]));
-
-
+// console.log( getAllMatches(["Барселона", "Реал", "Ліверпуль", "Баварія"]));
 
 /*Task-18*/
 // Напишіть функцію findPairs(array, target),
@@ -330,27 +257,23 @@ console.log( getAllMatches(["Барселона", "Реал", "Ліверпул�
 // Результат:
 // [[1, 6], [2, 5], [3, 4]]
 
-const findPairs = (array, target)=>{
-let item =[]
+// const findPairs = (array, target)=>{
+// let item =[]
 
-for (let i = 0; i < array.length; i++) {
-  for (let j = i + 1; j < array.length; j++) {
-  if (array[i] + array[j] === target) {
- item.push([array[i], array[j]]);
-  }
+// for (let i = 0; i < array.length; i++) {
+//   for (let j = i + 1; j < array.length; j++) {
+//   if (array[i] + array[j] === target) {
+//  item.push([array[i], array[j]]);
+//   }
 
-  }
+//   }
 
-};
+// };
 
+//   return item
 
-  return item
-
-};
-console.log(findPairs([1, 2, 3, 4, 5, 6], 7));
-
-
-
+// };
+// console.log(findPairs([1, 2, 3, 4, 5, 6], 7));
 
 /*Task-19*/
 // Напишіть функцію printMatrix(matrix),
@@ -370,43 +293,36 @@ console.log(findPairs([1, 2, 3, 4, 5, 6], 7));
 // 4 5 6
 // 7 8 9
 
-const matrix = [
-  [1, 2, 3],
-  [4, 5, 6],
-  [7, 8, 9]
-];
+// const matrix = [
+//   [1, 2, 3],
+//   [4, 5, 6],
+//   [7, 8, 9]
+// ];
 
+// const printMatrix = (matrix)=>{
+// // for (let a = 0; a < matrix.length; a++) {
+// // let strouk = ""
+// // for (let b = 0; b < matrix[a].length; b++){
+// // strouk += matrix[a][b] + " "
 
-const printMatrix = (matrix)=>{
-// for (let a = 0; a < matrix.length; a++) {
-// let strouk = ""
-// for (let b = 0; b < matrix[a].length; b++){
-// strouk += matrix[a][b] + " "
+// // }
+// // console.log(strouk);
+
+// // }
+
+// for (const item of matrix) {
+
+//     let row = ""
+//     for (const number of item) {
+
+//         row += number + " "
+//     }
+//     console.log(row.trim());
 
 // }
-// console.log(strouk);
 
 // }
-
-for (const item of matrix) {
-
-    let row = ""
-    for (const number of item) {
-       
-        row += number + " "
-    }
-    console.log(row.trim());
-    
-}
-
-
-}
-printMatrix(matrix);
-
-
-
-
-
+// printMatrix(matrix);
 
 /*Task-20*/
 // Є два масиви з іменами та прізвищами.
@@ -433,39 +349,31 @@ printMatrix(matrix);
 //   "Kate Wilson"
 // ]
 
+// const names = ["Anna", "John", "Kate"];
+// const surnames = ["Smith", "Brown", "Wilson"];
+// const  createFullNames = (names, surnames) => {
+//     let totalName = []
+// // for (let i = 0; i < names.length; i++) {
+// //   for (let f = 0; f < surnames.length; f++) {
+// //        totalName.push(`${names[i]} ${surnames[f]}`)
 
-const names = ["Anna", "John", "Kate"];
-const surnames = ["Smith", "Brown", "Wilson"];
-const  createFullNames = (names, surnames) => {
-    let totalName = []
-// for (let i = 0; i < names.length; i++) {
-//   for (let f = 0; f < surnames.length; f++) {
-//        totalName.push(`${names[i]} ${surnames[f]}`)
-    
-//   }
-    
+// //   }
+
+// // }
+// // return totalName;
+// for (const item1 of names) {
+
+//     for (const item2 of surnames) {
+//         totalName.push(`${item1} ${item2}`)
+
+//     }
+
 // }
-// return totalName;
-for (const item1 of names) {
+// return totalName
 
-   
-    for (const item2 of surnames) {
-        totalName.push(`${item1} ${item2}`)
+// };
 
-    }
-   
-}
-return totalName
-
-};
-
- console.log(createFullNames(names, surnames));
-   
-
-
-
-
-
+//  console.log(createFullNames(names, surnames));
 
 /*Task-21*/
 // Створіть функцію createProfile(), яка приймає
@@ -486,18 +394,11 @@ return totalName
 // Для другого виклику:
 // "Name: Peter, Age: 18, City: Unknown city"
 
-
-const createProfile = (name, age, city) =>{
-return `"Name: "${name}", Age: ${age || 18}, City: ${city || "Unknown city"}"`
-}
-console.log(createProfile("Anna", 25, "London"));
-console.log(createProfile("Peter"));
-
-
-
-
-
-
+// const createProfile = (name, age, city) =>{
+// return `"Name: "${name}", Age: ${age || 18}, City: ${city || "Unknown city"}"`
+// }
+// console.log(createProfile("Anna", 25, "London"));
+// console.log(createProfile("Peter"));
 
 /*Task-22*/
 // Є масив категорій товарів:
@@ -525,33 +426,27 @@ console.log(createProfile("Peter"));
 //    2. Jeans
 //    3. Shoes
 
+// const categories = [
+//   ["Phones", "Tablets", "Laptops"],
+//   ["T-shirts", "Jeans", "Shoes"],
+//   ["Milk", "Bread", "Cheese"]
+// ];
+// const categoryNames = ["Electronics", "Clothes", "Food"];
 
-const categories = [
-  ["Phones", "Tablets", "Laptops"],
-  ["T-shirts", "Jeans", "Shoes"],
-  ["Milk", "Bread", "Cheese"]
-];
-const categoryNames = ["Electronics", "Clothes", "Food"];
+// const  printCatalog = () => {
 
-const  printCatalog = () => {
+// for (let i = 0; i < categoryNames.length; i++) {
+// console.log(`${i + 1}. ${categoryNames[i]}`);
+// for (let f = 0; f < categories[i].length; f++){
+// console.log(`${f + 1}. ${categories[i][f]}`);
 
-for (let i = 0; i < categoryNames.length; i++) {
-console.log(`${i + 1}. ${categoryNames[i]}`);
-for (let f = 0; f < categories[i].length; f++){
-console.log(`${f + 1}. ${categories[i][f]}`);
+// }
 
-}
-    
-}
+// }
 
+// };
 
-    
-};
-
-printCatalog()
-
-
-
+// printCatalog()
 
 /*Task-23*/
 // Є масив місць у кінотеатрі:
@@ -581,24 +476,201 @@ printCatalog()
 //   "Row 3, Seat 1",
 //   "Row 3, Seat 3"
 // ]
-const seats = [
-  ["free", "free", "busy"],
-  ["busy", "free", "free"],
-  ["free", "busy", "free"]
-];
-const findFreeSeats = () => {
-      let total = []
-for (let i = 0; i < seats.length; i++){
-for(let f = 0; f < seats[i].length; f++){
-if (seats[i][f] === "free") {
-    total.push(`Row ${i + 1} Seat ${f + 1}`)
-}
-    
-}
-}
-return total
+// const seats = [
+//   ["free", "free", "busy"],
+//   ["busy", "free", "free"],
+//   ["free", "busy", "free"]
+// ];
+// const findFreeSeats = () => {
+//       let total = []
+// for (let i = 0; i < seats.length; i++){
+// for(let f = 0; f < seats[i].length; f++){
+// if (seats[i][f] === "free") {
+//     total.push(`Row ${i + 1} Seat ${f + 1}`)
+// }
 
-}
+// }
+// }
+// return total
+
+// }
+
+// console.log(findFreeSeats());
+
+// const categories = [
+//   [
+//     { name: "Phone", stock: 5 },
+//     { name: "Tablet", stock: 0 }
+//   ],
+//   [
+//     { name: "Laptop", stock: 3 },
+//     { name: "Monitor", stock: 0 }
+//   ],
+//   [
+//     { name: "Mouse", stock: 10 },
+//     { name: "Keyboard", stock: 0 }
+//   ]
+// ];
+// const getAvailableProducts = (categories) =>{
+// let result = []
+// for (const item of categories) {
+
+//   for (const item1 of item) {
+// if (item1.stock >0) {
+//  result.push(item1.name)
+// }
+
+//   }
+// }
+// return result
+
+// };
+
+// console.log(getAvailableProducts(categories));
+
+// // ["Phone", "Laptop", "Mouse"]
+
+// const departments = [
+//   [
+//     { name: "Anna", salary: 1500 },
+//     { name: "John", salary: 900 }
+//   ],
+//   [
+//     { name: "Kate", salary: 2000 },
+//     { name: "Mike", salary: 800 }
+//   ],
+//   [
+//     { name: "Alex", salary: 1200 },
+//     { name: "Emma", salary: 2500 }
+//   ]
+// ];
+
+// const getEmployees = (departments, minSalary) => {
+// let result = []
+
+//   for (const item of departments) {
+//   for (const item1 of item) {
+//    if (item1.salary >= minSalary) {
+//    result.push(`${item1.name}: $${item1.salary}`)
+//    }
+
+//   }
+// }
+//  return result
+
+// }
+
+// console.log(getEmployees(departments, 1500));
+
+// // [
+// //   "Anna: $1500",
+// //   "Kate: $2000",
+// //   "Emma: $2500"
+// // ]
+
+// console.log(getEmployees(departments, 3000));
+// // []
+
+// const categories = [
+//   [
+//     { name: "Phone", price: 500, stock: 3 },
+//     { name: "Tablet", price: 300, stock: 2 },
+//   ],
+//   [
+//     { name: "Laptop", price: 1000, stock: 4 },
+//     { name: "Monitor", price: 200, stock: 0 },
+//   ],
+//   [
+//     { name: "Mouse", price: 50, stock: 10 },
+//     { name: "Keyboard", price: 100, stock: 5 },
+//   ],
+// ];
+
+// const getInventoryValue = (categories) => {
+//   let totalPrice = 0;
+
+//   for (const item of categories) {
+//     for (const item1 of item) {
+//       let total = item1.price * item1.stock;
+//     totalPrice += total
+//     }
+//   }
+//   return totalPrice
+// };
+
+// console.log(getInventoryValue(categories));
+// // 7100
 
 
-console.log(findFreeSeats());
+
+
+// const users = [
+//   { id: 1, name: "Anna", age: 25, role: "admin", isActive: true },
+//   { id: 2, name: "John", age: 19, role: "user", isActive: false },
+//   { id: 3, name: "Kate", age: 17, role: "user", isActive: true },
+//   { id: 4, name: "Mike", age: 30, role: "user", isActive: true },
+//   { id: 5, name: "Alex", age: 22, role: "admin", isActive: true }
+// ];
+// const getUsersByRole = (users, role) =>{
+// return users
+// .filter((item)=> item.age >= 18 && item.isActive === true && item.role === role)
+// .map((item)=> {
+//   return { 
+//     id: item.id,
+//     name: item.name
+//   }
+// })
+
+
+
+// }
+
+
+
+
+
+// console.log(getUsersByRole(users, "admin"));
+
+// // [
+// //   { id: 1, name: "Anna" },
+// //   { id: 5, name: "Alex" }
+// // ]
+
+// console.log(getUsersByRole(users, "user"));
+
+// // [
+// //   { id: 4, name: "Mike" }
+// // ]
+
+// console.log(getUsersByRole(users, "manager"));
+// // []
+
+
+
+// const products = [
+//   { id: 1, name: "Laptop", price: 1200, stock: 5 },
+//   { id: 2, name: "Mouse", price: 50, stock: 0 },
+//   { id: 3, name: "Monitor", price: 300, stock: 3 },
+//   { id: 4, name: "Keyboard", price: 100, stock: 8 }
+// ];
+// const prepareProducts = (products) =>{
+// return products
+// .filter((item)=> item.stock > 0)
+// .map((item)=>{
+//   return{...item ,totalValue: item.price * item.stock
+//   }
+
+
+// })
+
+// }
+
+
+
+// console.log(prepareProducts(products));
+
+// // [
+// //   { id: 1, name: "Laptop", price: 1200, stock: 5, totalValue: 6000 },
+// //   { id: 3, name: "Monitor", price: 300, stock: 3, totalValue: 900 },
+// //   { id: 4, name: "Keyboard", price: 100, stock: 8, totalValue: 800 }
+// // ]
