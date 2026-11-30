@@ -2461,20 +2461,15 @@
 // return cart.map((item)=> {
 //    if (item.id === product.id) {
 //    return {...item, quantity: item.quantity + 1}
-//    } 
+//    }
 //     return item;
 // }) ;
-  
 
 // }else{
 // return[...cart, {...product, quantity: 1}]
 // }
 
-
 // }
-
-
-
 
 // console.log(addToCart(cart, product));
 
@@ -2498,19 +2493,17 @@
 //       if (findProduct.quantity > 1) {
 //         return cart.map((item)=>{
 //             if (item.id === productId) {
-//              return {...item, quantity: item.quantity -1} 
+//              return {...item, quantity: item.quantity -1}
 //             }else{
 //              return item;
 //             }
 //         });
-      
+
 //           }
 // else if (findProduct.quantity === 1) {
 //             return cart.filter((item) => item.id !== productId)
 
-      
-        
-// }      
+// }
 // };
 // console.log(removeFromCart(cart, 1));
 // // Laptop: quantity: 1
@@ -2524,8 +2517,6 @@
 // console.log(removeFromCart(cart, 10));
 // // Корзина без изменений
 
-
-
 // const users = [
 //   { id: 1, name: "Alex", email: "alex@gmail.com" },
 //   { id: 2, name: "John", email: "john@gmail.com" },
@@ -2533,7 +2524,6 @@
 // ];
 
 // const updateEmail = (users, userId, newEmail) =>{
-
 
 // return users.map((item)=>{
 //     if (item.id === userId) {
@@ -2543,13 +2533,7 @@
 //     }
 // })
 
-
-
-
-
-
 // }
-
 
 // console.log(updateEmail(users, 2, "john@outlook.com"));
 
@@ -2567,7 +2551,6 @@
 // }
 // });
 
-
 // };
 // console.log(toggleFavorite(products, 2));
 
@@ -2582,8 +2565,7 @@
 // const searchProducts = (products, query)=>{
 //     return products
 // .filter((product)=> product.name.toUpperCase().includes(query.toUpperCase()) && product.stock > 0)
-    
-    
+
 // };
 
 // console.log(searchProducts(products, "IPHONE"));
@@ -2600,8 +2582,6 @@
 // .filter((product)=> product.price <= maxPrice && product.stock > 0)
 // .map((item)=> item.name);
 
-
-
 // };
 // console.log(getAffordableProducts(products, 300));
 // // ["Mouse", "Monitor", "Headphones"]
@@ -2611,7 +2591,6 @@
 
 // console.log(getAffordableProducts(products, 20));
 // // []
-
 
 // const orders = [
 //   { id: 1, customer: "Anna", price: 500, status: "pending" },
@@ -2632,42 +2611,266 @@
 //   } else {
 //     return item
 //   }
-   
+
 // })
 
 // };
 // console.log(updateOrderStatus(orders, 3, "shipped"));
 
+// const orders = [
+//   { id: 1, price: 500, status: "completed" },
+//   { id: 2, price: 300, status: "cancelled" },
+//   { id: 3, price: 800, status: "completed" },
+//   { id: 4, price: 200, status: "pending" },
+//   { id: 5, price: 400, status: "completed" }
+// ];
+// const getOrderStats = (orders) =>{
 
+// const completedOrders = orders
+// .filter((item)=> item.status === "completed")
+// const totalOrders = completedOrders.length;
+// const totalRevenue = completedOrders.reduce((total,price)=>  total + price.price,0);
+// const orderIds = completedOrders.map((item)=> item.id)
 
-const orders = [
-  { id: 1, price: 500, status: "completed" },
-  { id: 2, price: 300, status: "cancelled" },
-  { id: 3, price: 800, status: "completed" },
-  { id: 4, price: 200, status: "pending" },
-  { id: 5, price: 400, status: "completed" }
-];
-const getOrderStats = (orders) =>{
+// return {
+//     totalOrders: totalOrders,
+//     totalRevenue: totalRevenue,
+//     orderIds: orderIds,
 
+// }
+
+// }
+
+// console.log(getOrderStats(orders));
+
+// const sales = {
+//   monday: 1200,
+//   tuesday: 800,
+//   wednesday: 1500,
+//   thursday: 0,
+//   friday: 2000,
+//   saturday: 2500,
+//   sunday: 0
+// };
+// const getSalesStats = (sales) =>{
+// const   totalRevenue = Object.values(sales);
+// const totalSales = totalRevenue
+// .reduce((total, item)=> {
+//   return total + item;
+// },0)
+// const activeDays = totalRevenue
+// .filter((item)=> item > 0)
+// .map((item)=> item)
+
+// const inactiveDays = Object.keys(sales)
+// .filter((item)=> sales[item] === 0)
+
+// return {
+//   totalRevenue: totalSales,
+//   activeDays: activeDays.length,
+//   inactiveDays: inactiveDays
+// }
+// }
+
+// console.log(getSalesStats(sales));
+
+// const inventory = {
+//   laptop: 5,
+//   mouse: 0,
+//   monitor: 2,
+//   keyboard: 8,
+//   tablet: 1,
+//   headphones: 0
+// };
+// const getLowStockProducts = (inventory, minStock) =>{
+// return  Object.keys(inventory)
+// .filter((item)=> inventory[item] <= minStock)
+// .map((item)=>{
+//   return {
+//     name: item,
+//     stock:inventory[item]
+//   }
+// })
+
+// }
+
+// console.log(getLowStockProducts(inventory, 2));
+
+// const users = {
+//   Alex: 25,
+//   John: 16,
+//   Maria: 21,
+//   Anna: 17,
+//   David: 32,
+//   Kate: 28
+// };
+
+// const getAdultUsers = (users) =>{
+// return Object.keys(users)
+// .filter((item)=> users[item] >= 18)
+// .map((item)=>{
+//   return {
+//     name: item,
+//     age: users[item],
+//     isAdult: users[item] >= 18
+
+//   }
+// })
+
+// }
+
+// console.log(getAdultUsers(users));
+
+// const settings = {
+//   darkMode: true,
+//   notifications: false,
+//   autoSave: true,
+//   location: false,
+//   sound: true
+// };
+
+// const getEnabledSettings = (settings) =>{
+// const objectSetings = Object.keys(settings)
+// .filter((item)=> settings[item] === true)
+
+// return objectSetings
+// }
+// console.log(getEnabledSettings(settings));
+
+// const discounts = {
+//   laptop: 15,
+//   mouse: 5,
+//   monitor: 20,
+//   keyboard: 0,
+//   tablet: 25,
+//   headphones: 10
+// };
+
+// const getDiscountedProducts = (discounts, minDiscount) =>{
+
+//   return Object.keys(discounts)
+//   .filter((item)=> discounts[item] >= minDiscount)
+//   .map((item)=>{
+//     return {
+//       name: item,
+//       discount: discounts[item],
+//       isBigDiscount: discounts[item] >= 20
+//     }
+//   })
+// }
+// console.log(getDiscountedProducts(discounts, 10));
+
+// const salaries = {
+//   Alex: 1500,
+//   Maria: 2300,
+//   John: 900,
+//   David: 3200,
+//   Anna: 1800,
+//   Kate: 2700,
+// };
+
+// const getSalaryStats = (salaries) => {
+//   const totalSalary = Object.values(salaries).reduce(
+//     (total, item) => total + item,
+//   0);
+//   const average = Object.keys(salaries).length;
+//   const averageSalary = totalSalary / average;
+//   const highSalaryCount = Object.values(salaries)
+//   .filter((item)=> item >= 2000)
+//  const hasLowSalary = Object.values(salaries)
+//  .some((item)=> item < 1000)
+// const allPaid = Object.values(salaries)
+// .every((item)=> item > 0)
+// return {
+//   totalSalary, 
+//    averageSalary,
+//     highSalaryCount: highSalaryCount.length,
+//     hasLowSalary,
+//     allPaid
+// }
+// };
+// console.log(getSalaryStats(salaries));
+
+// const inventory = {
+//   laptop: 10,
+//   mouse: 25,
+//   monitor: 8,
+//   keyboard: 15
+// };
+// const delivery = {
+//   laptop: 5,
+//   mouse: 10,
+//   headphones: 20
+// };
+// const updateInventory = (inventory, delivery) =>{
+// let newObj = {...inventory};
+// for (const item of Object.keys(delivery)) {
+//   if (Object.hasOwn(newObj, item)) {
+//  newObj[item] += delivery[item]
+//   }else{
+//   newObj[item] = delivery[item]
+//   }
   
-const completedOrders = orders
-.filter((item)=> item.status === "completed")
-const totalOrders = completedOrders.length;
-const totalRevenue = completedOrders.reduce((total,price)=>  total + price.price,0);
-const orderIds = completedOrders.map((item)=> item.id)
+// }
+
+//  return newObj
 
 
-return {
-    totalOrders: totalOrders,
-    totalRevenue: totalRevenue,
-    orderIds: orderIds,
+// };
+
+// console.log(updateInventory(inventory, delivery));
+
+// const products = [
+//   { name: "Laptop", category: "electronics" },
+//   { name: "T-shirt", category: "clothing" },
+//   { name: "Mouse", category: "electronics" },
+//   { name: "Jeans", category: "clothing" },
+//   { name: "Apple", category: "food" },
+//   { name: "Monitor", category: "electronics" }
+// ];
+// const groupProducts = (products)=>{
+// const result = {};
+// for (const item of Object.values(products)) {
+//  if (Object.hasOwn(result, item.category)) {
+//   result[item.category].push(item.name)
+//  } else {
+//  [result[item.category] = [item.name]]
+//  }
+  
+// }
+// return result
+// };
+// console.log(groupProducts(products));
+
+
+// const products = [
+//   { name: "Laptop", category: "electronics", quantity: 5 },
+//   { name: "T-shirt", category: "clothing", quantity: 10 },
+//   { name: "Mouse", category: "electronics", quantity: 15 },
+//   { name: "Jeans", category: "clothing", quantity: 8 },
+//   { name: "Apple", category: "food", quantity: 30 },
+//   { name: "Monitor", category: "electronics", quantity: 4 }
+// ];
+
+
+// const  getCategoryStock = (products) => {
+// const newArrea = {};
+// for (const  item of products) {
+
+// if (Object.hasOwn(newArrea, item.category)) {
+//   newArrea[item.category] += item.quantity
+// } else {
+//   newArrea[item.category] = item.quantity
+// }
+  
+// }
+
+// return newArrea
+
+// };
+
+// console.log(getCategoryStock(products));
 
 
 
-}
 
-}
-
-
-
-console.log(getOrderStats(orders));
