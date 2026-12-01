@@ -601,9 +601,6 @@
 // console.log(getInventoryValue(categories));
 // // 7100
 
-
-
-
 // const users = [
 //   { id: 1, name: "Anna", age: 25, role: "admin", isActive: true },
 //   { id: 2, name: "John", age: 19, role: "user", isActive: false },
@@ -615,19 +612,13 @@
 // return users
 // .filter((item)=> item.age >= 18 && item.isActive === true && item.role === role)
 // .map((item)=> {
-//   return { 
+//   return {
 //     id: item.id,
 //     name: item.name
 //   }
 // })
 
-
-
 // }
-
-
-
-
 
 // console.log(getUsersByRole(users, "admin"));
 
@@ -645,8 +636,6 @@
 // console.log(getUsersByRole(users, "manager"));
 // // []
 
-
-
 // const products = [
 //   { id: 1, name: "Laptop", price: 1200, stock: 5 },
 //   { id: 2, name: "Mouse", price: 50, stock: 0 },
@@ -660,12 +649,9 @@
 //   return{...item ,totalValue: item.price * item.stock
 //   }
 
-
 // })
 
 // }
-
-
 
 // console.log(prepareProducts(products));
 
@@ -719,7 +705,6 @@
 //   unavailableProducts: []
 // }
 
-
 // const cart = [
 //   { id: 1, name: "Laptop", quantity: 2, stock: 5 },
 //   { id: 2, name: "Mouse", quantity: 3, stock: 2 },
@@ -727,11 +712,9 @@
 //   { id: 4, name: "Keyboard", quantity: 5, stock: 3 }
 // ];
 
-
-// const validateCart = (cart)=>{ 
+// const validateCart = (cart)=>{
 
 // const carts =  cart
-
 
 // .filter((item1)=> item1.quantity > item1.stock)
 // .map((item)=> item.name)
@@ -742,15 +725,12 @@
 
 // }
 
-
-
 // console.log(validateCart(cart));
 
 // // {
 // //   canCheckout: false,
 // //   unavailableProducts: ["Mouse", "Keyboard"]
 // // }
-
 
 // const users = [
 //   { id: 1, name: "Anna", isVerified: true },
@@ -769,17 +749,7 @@
 // }
 // }
 
-
 // console.log(checkUsers(users));
-
-
-
-
-
-
-
-
-
 
 /*Task-1*/
 // Напишіть скрипт, який для об'єкту user, послідовно:
@@ -796,9 +766,6 @@
 //     premium: true,
 //   };
 
-
-
-
 /*Task-2*/
 // Є об'єкт, в якому зберігаються зарплати команди
 // Напишіть код для додавання усіх зарплат та
@@ -810,10 +777,6 @@
 //     Poly: 160,
 //     Ajax: 1470,
 //   };
-
-
-
-
 
 /*Task-3*/
 // Напишіть функцію getProperty(obj, key),
@@ -836,8 +799,6 @@
 // console.log(getProperty(product, "name"));
 // console.log(getProperty(product, "weight"));
 
-
-
 /*Task-4*/
 // Напишіть функцію updateProperty(obj, key, value),
 // яка змінює значення властивості.
@@ -854,11 +815,9 @@
 
 // return obj
 
-
 // }
 // console.log(updateProperty(user, "name", "Alex"));
 // console.log(updateProperty(user, "sity", "odessa"));
-
 
 /*Task-5*/
 // Напишіть функцію getStringValues(obj),
@@ -878,16 +837,11 @@
 //     if (typeof obj[key] === "string"){
 // source.push(obj[key])
 //     }
-    
-  
-    
-    
+
 // }
 // return source
 // }
 // console.log(getStringValues(data));
-
-
 
 /*Task-6*/
 // Напишіть функцію invertObject(obj),
@@ -922,7 +876,7 @@
 // };
 // /*
 // key = 'name'
-// if !obj['name'] -> !'Alex' // if не спрацюе 
+// if !obj['name'] -> !'Alex' // if не спрацюе
 
 // key = 'email'
 // if !obj['email'] -> !'' // if спрацюе
@@ -939,18 +893,15 @@
 //   }
 //   return result;
 
-  // const result = {};
-  // for (key in obj) {
-  //     if(!obj[key]) {
-  //         result[key] = obj[key];
-  //     }
-  // }
-  // return Object.keys(result);
+// const result = {};
+// for (key in obj) {
+//     if(!obj[key]) {
+//         result[key] = obj[key];
+//     }
+// }
+// return Object.keys(result);
 // }
 // console.log(getEmptyValues(user));
-
-
-
 
 /*Task-8*/
 // Напишіть функцію findKeyByValue(obj, value),
@@ -968,19 +919,13 @@
 // for (const item of Object.keys(obj)) {
 //     if (obj[item] === value) {
 //         return item;
-//     } 
+//     }
 // }
 
 // return null;
 
-
 // }
 // console.log(findKeyByValue(user,"Kyiv"));
-
-
-
-
-
 
 /*Task-9*/
 // Напишіть функцію filterObject(obj, keys),
@@ -1008,8 +953,6 @@
 // };
 // console.log(filterObject(user, keys));
 
-
-
 /*Task-10*/
 // Створіть об'єкт calculator з наступними методами:
 // read(a, b) - приймає два аргумента і зберігає їх як властивості об'єкта,
@@ -1036,7 +979,6 @@
 // Object.hasOwn(this, "b");
 // },
 
-
 // mult(){
 //  if (this.exist()) {
 //          return  this.a * this.b
@@ -1050,9 +992,6 @@
 // console.log(calculator.sum());
 // console.log(calculator.mult());
 // console.log(calculator.exist());
-
-
-
 
 /*Task-11*/
 // Напишіть функцію calcTotalPrice(fruits, fruitName),
@@ -1072,22 +1011,308 @@
 //     { name: "Банан", price: 125, quantity: 3 },
 //   ];
 
-
 //   const calcTotalPrice = (fruits, fruitName) =>{
 // const totalPrice =  fruits
 // .filter((item)=> item.name === fruitName)
 // .reduce((total, item)=>{
 // const totalFruit = item.price * item.quantity
-// return totalFruit + total 
+// return totalFruit + total
 // },0)
-
 
 // return totalPrice
 //   }
-// console.log(calcTotalPrice(fruits, "Яблуко"));  
-// console.log(calcTotalPrice(fruits, "Апельсин")); 
-// console.log(calcTotalPrice(fruits, "Банан"));  
-// console.log(calcTotalPrice(fruits, "Груша"));  
-// console.log(calcTotalPrice(fruits, "Виноград")); 
-// console.log(calcTotalPrice(fruits, "Ківі")); 
+// console.log(calcTotalPrice(fruits, "Яблуко"));
+// console.log(calcTotalPrice(fruits, "Апельсин"));
+// console.log(calcTotalPrice(fruits, "Банан"));
+// console.log(calcTotalPrice(fruits, "Груша"));
+// console.log(calcTotalPrice(fruits, "Виноград"));
+// console.log(calcTotalPrice(fruits, "Ківі"));
+
+//  Task-16 */
+// Створіть об'єкт student з методами:
+//
+// setGrades(math, english, physics) - зберігає три оцінки,
+// getAverage() - повертає середню оцінку,
+// getMinGrade() - повертає найменшу оцінку,
+// getMaxGrade() - повертає найбільшу оцінку,
+// isExcellent() - перевіряє, чи всі оцінки не менші за 10.
+//
+// Умови:
+// 1. Оцінки повинні бути від 1 до 12.
+// 2. Якщо оцінки не задані, методи повертають "No grades".
+//
+// const student = {
+//   setGrades(math, english, physics) {
+//     if (
+//       math >= 1 &&
+//       math <= 12 &&
+//       english >= 1 &&
+//       english <= 12 &&
+//       physics >= 1 &&
+//       physics <= 12
+//     ) {
+//       this.math = math;
+//       this.english = english;
+//       this.physics = physics;
+//     }
+//   },
+//   getAverage() {
+//     if (
+//       this.math === undefined ||
+//       this.english === undefined ||
+//       this.physics === undefined
+//     ) {
+//       return "No grades";
+//     }
+//     return (this.math + this.english + this.physics) / 3;
+//   },
+//   getMinGrade() {
+//     if (
+//       this.math === undefined ||
+//       this.english === undefined ||
+//       this.physics === undefined
+//     ) {
+//       return "No grades";
+//     }
+//     return Math.min(this.math, this.english, this.physics);
+//   },
+//   getMaxGrade() {
+//     if (
+//       this.math === undefined ||
+//       this.english === undefined ||
+//       this.physics === undefined
+//     ) {
+//       return "No grades";
+//     }
+//     return Math.max(this.math, this.english, this.physics);
+//   },
+//   isExcellent() {
+//     return this.math >= 10 && this.english >= 10 && this.physics >= 10;
+//   },
+// };
+// student.setGrades(10, 11, 12);
+// console.log(student.getAverage());
+// console.log(student.getMinGrade());
+// console.log(student.getMaxGrade());
+// console.log(student.isExcellent());
+
+
+// const bankAccount = {
+//   owner: "Alex",
+//   balance: 5000,
+//   dailyLimit: 2000,
+//   withdrawnToday: 0,
+//   isBlocked: false,
+
+//   deposit(amount) {
+//     if (amount > 0 && !this.isBlocked) {
+//       this.balance += amount;
+//     }
+//   },
+//   canWithdraw(amount) {
+//     if (
+//       amount > 0 &&
+//       this.balance >= amount &&
+//       !this.isBlocked &&
+//       this.withdrawnToday + amount <= this.dailyLimit
+//     ) {
+//       return true;
+//     } else {
+//       return false;
+//     }
+//   },
+//   withdraw(amount) {
+//     if (this.canWithdraw(amount)) {
+//       this.balance -= amount
+//       this.withdrawnToday += amount
+//       return true
+//     }else{
+//       return false
+//     }
+//   },
+
+//   blockAccount() {
+//     this.isBlocked = true
+//   },
+//   unblockAccount() {
+//     this.isBlocked = false
+//   },
+//   resetDailyLimit() {
+//     this.withdrawnToday  = 0
+//   }
+// };
+
+// bankAccount.deposit(1000);
+
+// console.log(bankAccount.balance); // 6000
+
+// console.log(bankAccount.withdraw(1500)); // true
+// console.log(bankAccount.balance); // 4500
+// console.log(bankAccount.withdrawnToday); // 1500
+
+// console.log(bankAccount.withdraw(600)); // false
+// console.log(bankAccount.withdraw(500)); // true
+
+// console.log(bankAccount.balance); // 4000
+// console.log(bankAccount.withdrawnToday); // 2000
+
+// bankAccount.resetDailyLimit();
+
+// console.log(bankAccount.withdrawnToday); // 0
+
+// bankAccount.blockAccount();
+
+// console.log(bankAccount.withdraw(100)); // false
+
+// bankAccount.unblockAccount();
+
+// console.log(bankAccount.withdraw(100)); // true
+// console.log(bankAccount.balance); // 3900
+
+
+// const hotelRoom = {
+//   roomNumber: 205,
+//   pricePerNight: 1500,
+//   maxGuests: 3,
+//   isBooked: false,
+//   guestName: null,
+//   guests: 0,
+//   nights: 0,
+
+// canBook(guests, nights){
+//   return !this.isBooked && guests > 0 && guests <= this.maxGuests && nights > 0
   
+
+// },
+// book(name, guests, nights){
+  
+// if (!this.canBook( guests, nights)) {
+//   return false
+// }
+// this.guestName = name;
+// this.guests = guests;
+// this.nights = nights;
+// this.isBooked = true
+// return true
+// },
+// getTotalPrice(){
+// if (!this.isBooked) {
+// return 0 
+// }
+//   return this.pricePerNight * this.nights
+
+// },
+// extendStay(nights){
+// if (this.isBooked && nights > 0) {
+//   this.nights += nights
+// }
+// },
+// cancelBooking(){
+// this.isBooked = false;
+// this.guestName = null;
+// this.guests = 0;
+// this.nights = 0;
+// }
+
+
+
+// };
+
+
+// console.log(hotelRoom.book("Alex", 4, 3)); // false
+// console.log(hotelRoom.book("Alex", 2, 3)); // true
+
+// console.log(hotelRoom.isBooked); // true
+// console.log(hotelRoom.getTotalPrice()); // 4500
+
+// console.log(hotelRoom.book("John", 1, 2)); // false
+
+// hotelRoom.extendStay(2);
+
+// console.log(hotelRoom.nights); // 5
+// console.log(hotelRoom.getTotalPrice()); // 7500
+
+// hotelRoom.cancelBooking();
+
+// console.log(hotelRoom.isBooked); // false
+// console.log(hotelRoom.guestName); // null
+// console.log(hotelRoom.guests); // 0
+// console.log(hotelRoom.nights); // 0
+// console.log(hotelRoom.getTotalPrice()); // 0
+
+
+// const subscription = {
+//   username: "Alex",
+//   balance: 500,
+//   plan: null,
+//   daysLeft: 0,
+//   isActive: false,
+
+//   plans: {
+//     basic: 100,
+//     premium: 250,
+//     family: 400
+//   },
+// deposit(amount){
+// if (amount > 0) {
+//   this.balance += amount
+// }
+// },
+// canSubscribe(plan){
+//  return (
+//     this.plans[plan] !== undefined &&
+//     this.balance >= this.plans[plan] &&
+//     !this.isActive
+//   );
+// },
+// subscribe(plan){
+// if (this.canSubscribe(plan)) {
+// this.balance -= this.plans[plan];
+//   this.plan = plan;
+// this.isActive = true; 
+// this.daysLeft = 30;
+// return true
+// }else{
+//   return false
+// }
+// },
+// passDays(days) {
+//   if (this.isActive && days > 0) {
+//     this.daysLeft -= days;
+
+//     if (this.daysLeft <= 0) {
+//       this.cancelSubscription();
+//     }
+//   }
+// },
+// cancelSubscription(){
+// this.isActive = false;
+// this.daysLeft = 0;
+// this.plan = null;
+// }
+// };
+
+// console.log(subscription.subscribe("premium")); // true
+// console.log(subscription.balance); // 250
+// console.log(subscription.plan); // "premium"
+// console.log(subscription.daysLeft); // 30
+// console.log(subscription.isActive); // true
+
+// console.log(subscription.subscribe("basic")); // false
+
+// subscription.passDays(10);
+
+// console.log(subscription.daysLeft); // 20
+
+// subscription.passDays(25);
+
+// console.log(subscription.daysLeft); // 0
+// console.log(subscription.isActive); // false
+// console.log(subscription.plan); // null
+
+// console.log(subscription.subscribe("family")); // false
+
+// subscription.deposit(200);
+
+// console.log(subscription.subscribe("family")); // true
+// console.log(subscription.balance); // 50

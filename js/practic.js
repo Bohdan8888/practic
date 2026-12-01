@@ -2871,6 +2871,87 @@
 
 // console.log(getCategoryStock(products));
 
+// const orders = [
+//   { id: 1, status: "completed" },
+//   { id: 2, status: "pending" },
+//   { id: 3, status: "completed" },
+//   { id: 4, status: "cancelled" },
+//   { id: 5, status: "pending" },
+//   { id: 6, status: "completed" },
+//   { id: 7, status: "cancelled" }
+// ];
+// const countOrdersByStatus = (orders) =>{
+// const result = {};
+// for (const  item of Object.values(orders)) {
+//   if (Object.hasOwn(result, item.status)) {
+//     result [item.status] += 1
+//   }else{
+//     result[item.status] = 1
+//   }
+  
+  
+// }
+// return result
+
+// };
+// console.log(countOrdersByStatus(orders));
+
+// const user = {
+//   name: "Alex",
+//   age: 25,
+//   city: "Kyiv",
+//   isPremium: false
+// };
+// const updates = {
+//   age: 26,
+//   city: "Odesa",
+//   isPremium: true,
+//   email: "alex@gmail.com"
+// };
+
+// const  updateUser = (user, updates)=>{
+// const result ={...user}
+// for (const item of Object.keys(updates)) {
+//     if (Object.hasOwn(result, item)) {
+//       result[item] = updates[item]
+//     }
+    
+// }
+// return result
+// }
+// console.log(updateUser(user, updates));
+
+// const warehouse = {
+//   products: {
+//     laptop: 10,
+//     mouse: 25,
+//     monitor: 8
+//   },
+// addProduct(name, quantity){
+
+// if (this.products[name] !== undefined) {
+//     this.products[name] += quantity
+// } else {
+//     this.products[name] = quantity
+// }
+
+// },
+// removeProduct(name){
+// delete this.products[name]
+// },
+
+// getQuantity(name){
+// if (this.products[name] !== undefined) {
+//     return this.products[name]
+// } else {
+//     return 0
+// }
+// }
 
 
 
+// };
+// warehouse.addProduct("laptop", 5);
+// warehouse.addProduct("keyboard", 20);
+
+// console.log(warehouse.products);
