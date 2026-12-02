@@ -1316,3 +1316,212 @@
 
 // console.log(subscription.subscribe("family")); // true
 // console.log(subscription.balance); // 50
+
+// const wishlist = {
+//   products: [
+//     { id: 1, name: "Laptop", price: 25000 },
+//     { id: 2, name: "Mouse", price: 1500 },
+//     { id: 3, name: "Keyboard", price: 3000 }
+//   ],
+// addProduct(product){
+//     const someId = this.products.some((item)=> item.id === product.id);
+//     if (product.price > 0 && !someId) {
+//         this.products.push(product)
+//         return true
+//     }else{
+//         return false
+//     }
+    
+// },
+// removeProduct(productId){
+//  const index = this.products.findIndex((item)=> item.id === productId);
+// if (index !== -1) {
+//     this.products.splice(index, 1)
+//     return true
+// } else {
+//     return false
+// }
+// },
+// getTotalPrice(){
+// const totalPrice = this.products.reduce((total, item)=> item.price + total ,0)
+// return totalPrice
+// },
+// };
+
+
+// console.log(wishlist.getTotalPrice());
+// // 29500
+
+// console.log(wishlist.addProduct({
+//   id: 4,
+//   name: "Monitor",
+//   price: 8000
+// }));
+// // true
+
+// console.log(wishlist.addProduct({
+//   id: 2,
+//   name: "Mouse",
+//   price: 1500
+// }));
+// // false
+
+// console.log(wishlist.addProduct({
+//   id: 5,
+//   name: "Headphones",
+//   price: -500
+// }));
+// // false
+
+// console.log(wishlist.getTotalPrice());
+// // 37500
+
+// console.log(wishlist.removeProduct(1));
+// // true
+
+// console.log(wishlist.removeProduct(99));
+// // false
+
+// console.log(wishlist.getTotalPrice());
+// // 12500
+
+
+// const phoneBook = {
+//   contacts: [
+//     { id: 1, name: "Alex", phone: "0501234567" },
+//     { id: 2, name: "David", phone: "0671234567" },
+//     { id: 3, name: "John", phone: "0931234567" }
+//   ],
+
+//   addContact(contact) {
+// const someId = this.contacts.some((item)=> item.id === contact.id)
+// if (!someId && contact.name !== "" && contact.phone !== "") {
+//     this.contacts.push(contact)
+//     return true
+// } else {
+//     return false
+// }
+//   },
+
+//   removeContact(contactId) {
+// const filterContact = this.contacts.filter((item)=> item.id !== contactId)
+// if (filterContact.length !== this.contacts.length) {
+//     this.contacts = filterContact
+//     return true 
+// } else {
+//     return false
+// }
+//   },
+
+//   changePhone(contactId, newPhone) {
+// const someId = this.contacts.find((item)=> item.id === contactId)
+// if (newPhone !== "" && someId) {
+//     someId.phone = newPhone
+//     return true
+// } else {
+//     return false
+// }
+
+//   }
+// };
+// console.log(phoneBook.addContact({
+//   id: 4,
+//   name: "Max",
+//   phone: "0991234567"
+// })); // true
+
+// console.log(phoneBook.addContact({
+//   id: 1,
+//   name: "Alex",
+//   phone: "0501234567"
+// })); // false
+
+// console.log(phoneBook.addContact({
+//   id: 5,
+//   name: "",
+//   phone: "0991234567"
+// })); // false
+
+// console.log(phoneBook.removeContact(2)); // true
+// console.log(phoneBook.removeContact(99)); // false
+
+// console.log(phoneBook.changePhone(1, "0509999999")); // true
+// console.log(phoneBook.changePhone(99, "0509999999")); // false
+// console.log(phoneBook.changePhone(3, "")); // false
+
+// console.log(phoneBook.contacts);
+// // [
+// //   { id: 1, name: "Alex", phone: "0509999999" },
+// //   { id: 3, name: "John", phone: "0931234567" },
+// //   { id: 4, name: "Max", phone: "0991234567" }
+// // ]
+
+
+const userManager = {
+  users: [
+    { id: 1, name: "Alex", isBlocked: false },
+    { id: 2, name: "David", isBlocked: true },
+    { id: 3, name: "John", isBlocked: false }
+  ],
+
+  addUser(user) {
+    const findId = this.users.some((item)=> item.id === user.id)
+    if (user.name  !== "" && !findId) {
+        this.users.push(user)
+        return true
+    } else {
+        return false
+    }
+  },
+
+  removeUser(userId) {
+    const filterId = this.users.filter((item)=> item.id !== userId)
+    if (this.users.length !== filterId.length) {
+        this.users = filterId
+        return true;
+    } else {
+        return false
+    }
+  },
+
+  blockUser(userId) {
+     const findId = this.users.find((item)=> item.id === userId)
+     if (findId && !findId.isBlocked) {
+        findId.isBlocked = true;
+        return true
+     } else {
+        return false
+     }
+  }
+};
+console.log(userManager.addUser({
+  id: 4,
+  name: "Max",
+  isBlocked: false
+})); // true
+
+console.log(userManager.addUser({
+  id: 1,
+  name: "Alex",
+  isBlocked: false
+})); // false
+
+console.log(userManager.addUser({
+  id: 5,
+  name: "",
+  isBlocked: false
+})); // false
+
+console.log(userManager.removeUser(3)); // true
+console.log(userManager.removeUser(99)); // false
+
+console.log(userManager.blockUser(1)); // true
+console.log(userManager.blockUser(2)); // false
+console.log(userManager.blockUser(99)); // false
+
+console.log(userManager.users);
+// [
+//   { id: 1, name: "Alex", isBlocked: true },
+//   { id: 2, name: "David", isBlocked: true },
+//   { id: 4, name: "Max", isBlocked: false }
+// ]
