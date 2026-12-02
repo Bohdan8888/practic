@@ -1457,71 +1457,226 @@
 // // ]
 
 
-const userManager = {
-  users: [
-    { id: 1, name: "Alex", isBlocked: false },
-    { id: 2, name: "David", isBlocked: true },
-    { id: 3, name: "John", isBlocked: false }
+// const userManager = {
+//   users: [
+//     { id: 1, name: "Alex", isBlocked: false },
+//     { id: 2, name: "David", isBlocked: true },
+//     { id: 3, name: "John", isBlocked: false }
+//   ],
+
+//   addUser(user) {
+//     const findId = this.users.some((item)=> item.id === user.id)
+//     if (user.name  !== "" && !findId) {
+//         this.users.push(user)
+//         return true
+//     } else {
+//         return false
+//     }
+//   },
+
+//   removeUser(userId) {
+//     const filterId = this.users.filter((item)=> item.id !== userId)
+//     if (this.users.length !== filterId.length) {
+//         this.users = filterId
+//         return true;
+//     } else {
+//         return false
+//     }
+//   },
+
+//   blockUser(userId) {
+//      const findId = this.users.find((item)=> item.id === userId)
+//      if (findId && !findId.isBlocked) {
+//         findId.isBlocked = true;
+//         return true
+//      } else {
+//         return false
+//      }
+//   }
+// };
+// console.log(userManager.addUser({
+//   id: 4,
+//   name: "Max",
+//   isBlocked: false
+// })); // true
+
+// console.log(userManager.addUser({
+//   id: 1,
+//   name: "Alex",
+//   isBlocked: false
+// })); // false
+
+// console.log(userManager.addUser({
+//   id: 5,
+//   name: "",
+//   isBlocked: false
+// })); // false
+
+// console.log(userManager.removeUser(3)); // true
+// console.log(userManager.removeUser(99)); // false
+
+// console.log(userManager.blockUser(1)); // true
+// console.log(userManager.blockUser(2)); // false
+// console.log(userManager.blockUser(99)); // false
+
+// console.log(userManager.users);
+// // [
+// //   { id: 1, name: "Alex", isBlocked: true },
+// //   { id: 2, name: "David", isBlocked: true },
+// //   { id: 4, name: "Max", isBlocked: false }
+// // ]
+
+
+
+// const warehouse = {
+//   products: [
+//     { id: 1, name: "Laptop", quantity: 10 },
+//     { id: 2, name: "Monitor", quantity: 5 },
+//     { id: 3, name: "Keyboard", quantity: 15 }
+//   ],
+
+//  addProduct(product){
+// const  filterProduct = this.products.find((item)=> item.id === product.id)
+// if (product.name !== "" && product.quantity > 0 && !filterProduct) {
+//   this.products.push(product)
+//   return true;
+
+// }else{
+//   return false
+// }
+
+//  },
+
+// removeProduct(productId){
+// const  filterProduct = this.products.filter((item)=> item.id !== productId)
+// if (this.products.length !== filterProduct.length) {
+//   this.products = filterProduct
+//   return true;
+// } else {
+//   return false;
+// }
+// },
+// updateQuantity(productId, quantity){
+// const  filterProduct = this.products.find((item)=> item.id === productId)
+// if (quantity >= 0 && filterProduct) {
+//   filterProduct.quantity = quantity
+//   return true
+// } else {
+//   return false
+// }
+// }
+
+// };
+// console.log(warehouse.addProduct({
+//   id: 4,
+//   name: "Mouse",
+//   quantity: 20
+// })); // true
+
+// console.log(warehouse.addProduct({
+//   id: 1,
+//   name: "Laptop",
+//   quantity: 5
+// })); // false
+
+// console.log(warehouse.addProduct({
+//   id: 5,
+//   name: "Headphones",
+//   quantity: -3
+// })); // false
+
+// console.log(warehouse.removeProduct(2)); // true
+// console.log(warehouse.removeProduct(99)); // false
+
+// console.log(warehouse.updateQuantity(1, 25)); // true
+// console.log(warehouse.updateQuantity(3, 0)); // true
+// console.log(warehouse.updateQuantity(1, -5)); // false
+// console.log(warehouse.updateQuantity(99, 10)); // false
+
+// console.log(warehouse.products);
+
+// // [
+// //   { id: 1, name: "Laptop", quantity: 25 },
+// //   { id: 3, name: "Keyboard", quantity: 0 },
+// //   { id: 4, name: "Mouse", quantity: 20 }
+// // ]
+
+
+const playlist = {
+  songs: [
+    { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
+    { id: 2, title: "Believer", duration: 204, isFavorite: true },
+    { id: 3, title: "Counting Stars", duration: 257, isFavorite: false }
   ],
 
-  addUser(user) {
-    const findId = this.users.some((item)=> item.id === user.id)
-    if (user.name  !== "" && !findId) {
-        this.users.push(user)
-        return true
-    } else {
-        return false
-    }
+  addSong(song) {
+const filterMusic = this.songs.filter((item)=> item.id !== song.id)
+if (this.songs.length === filterMusic.length && song.title !== "" && song.duration > 0) {
+  this.songs.push(song)
+  return true
+} else {
+  return false
+}
   },
 
-  removeUser(userId) {
-    const filterId = this.users.filter((item)=> item.id !== userId)
-    if (this.users.length !== filterId.length) {
-        this.users = filterId
-        return true;
-    } else {
-        return false
-    }
+  removeSong(songId) {
+const filterMusic = this.songs.filter((item)=> item.id !== songId)
+if (this.songs.length !== filterMusic.length) {
+  this.songs = filterMusic
+  return true 
+} else {
+  return false
+}
   },
 
-  blockUser(userId) {
-     const findId = this.users.find((item)=> item.id === userId)
-     if (findId && !findId.isBlocked) {
-        findId.isBlocked = true;
-        return true
-     } else {
-        return false
-     }
-  }
-};
-console.log(userManager.addUser({
+  toggleFavorite(songId) {
+const favoriteMusic = this.songs.find((item)=>item.id === songId);
+if (favoriteMusic) {
+  favoriteMusic.isFavorite = !favoriteMusic.isFavorite;
+return true
+
+}else {
+  return false
+}
+
+}
+}
+
+console.log(playlist.addSong({
   id: 4,
-  name: "Max",
-  isBlocked: false
+  title: "In The End",
+  duration: 216,
+  isFavorite: false
 })); // true
 
-console.log(userManager.addUser({
+console.log(playlist.addSong({
   id: 1,
-  name: "Alex",
-  isBlocked: false
+  title: "Blinding Lights",
+  duration: 200,
+  isFavorite: false
 })); // false
 
-console.log(userManager.addUser({
+console.log(playlist.addSong({
   id: 5,
-  name: "",
-  isBlocked: false
+  title: "Numb",
+  duration: -10,
+  isFavorite: false
 })); // false
 
-console.log(userManager.removeUser(3)); // true
-console.log(userManager.removeUser(99)); // false
+console.log(playlist.removeSong(3)); // true
+console.log(playlist.removeSong(99)); // false
 
-console.log(userManager.blockUser(1)); // true
-console.log(userManager.blockUser(2)); // false
-console.log(userManager.blockUser(99)); // false
+console.log(playlist.toggleFavorite(1)); // true
+console.log(playlist.songs[0].isFavorite); // true
 
-console.log(userManager.users);
+console.log(playlist.toggleFavorite(1)); // true
+console.log(playlist.songs[0].isFavorite); // false
+
+console.log(playlist.toggleFavorite(99)); // false
+
+console.log(playlist.songs);
 // [
-//   { id: 1, name: "Alex", isBlocked: true },
-//   { id: 2, name: "David", isBlocked: true },
-//   { id: 4, name: "Max", isBlocked: false }
+//   { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
+//   { id: 2, title: "Believer", duration: 204, isFavorite: true },
+//   { id: 4, title: "In The End", duration: 216, isFavorite: false }
 // ]
