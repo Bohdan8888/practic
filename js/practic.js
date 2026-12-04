@@ -2782,7 +2782,7 @@
 // const allPaid = Object.values(salaries)
 // .every((item)=> item > 0)
 // return {
-//   totalSalary, 
+//   totalSalary,
 //    averageSalary,
 //     highSalaryCount: highSalaryCount.length,
 //     hasLowSalary,
@@ -2810,11 +2810,10 @@
 //   }else{
 //   newObj[item] = delivery[item]
 //   }
-  
+
 // }
 
 //  return newObj
-
 
 // };
 
@@ -2836,12 +2835,11 @@
 //  } else {
 //  [result[item.category] = [item.name]]
 //  }
-  
+
 // }
 // return result
 // };
 // console.log(groupProducts(products));
-
 
 // const products = [
 //   { name: "Laptop", category: "electronics", quantity: 5 },
@@ -2852,7 +2850,6 @@
 //   { name: "Monitor", category: "electronics", quantity: 4 }
 // ];
 
-
 // const  getCategoryStock = (products) => {
 // const newArrea = {};
 // for (const  item of products) {
@@ -2862,7 +2859,7 @@
 // } else {
 //   newArrea[item.category] = item.quantity
 // }
-  
+
 // }
 
 // return newArrea
@@ -2888,8 +2885,7 @@
 //   }else{
 //     result[item.status] = 1
 //   }
-  
-  
+
 // }
 // return result
 
@@ -2915,7 +2911,7 @@
 //     if (Object.hasOwn(result, item)) {
 //       result[item] = updates[item]
 //     }
-    
+
 // }
 // return result
 // }
@@ -2948,14 +2944,11 @@
 // }
 // }
 
-
-
 // };
 // warehouse.addProduct("laptop", 5);
 // warehouse.addProduct("keyboard", 20);
 
 // console.log(warehouse.products);
-
 
 // const form = document.querySelector(".feedback-form");
 // const textarea = form.elements.message;
@@ -2971,3 +2964,74 @@
 // 	console.log(evt.target.elements.message.value);
 //   form.reset();
 // });
+
+
+
+///////////////////////////////////////////////////////////////////////
+// const button1 = document.querySelector("#decrease");
+// const button2 = document.querySelector("#reset");
+// const button3 = document.querySelector("#increase");
+// const counter = document.querySelector("#counter");
+
+// let count = 0;
+// const updateCounter = () => {
+//   counter.textContent = count;
+// };
+// const clickMinus = () => {
+//   if (count > 0) {
+//     count -= 1;
+//   }
+//   updateCounter();
+// };
+// button1.addEventListener("click", clickMinus);
+// const clickReset = () => {
+//   count = 0;
+//   updateCounter();
+// };
+// button2.addEventListener("click", clickReset);
+// const clickPlus = () => {
+//   count += 1;
+
+//   updateCounter();
+// };
+// button3.addEventListener("click", clickPlus);
+/////////////////////////////////////////////////////////////
+// const liteOrdark = document.querySelector("#theme-btn");
+// const body = document.querySelector("body");
+// const textAd = document.querySelector("#status");
+// const switchTheme = () => {
+//   if (body.classList.toggle("dark")) {
+//     textAd.textContent = "Dark mode is active";
+//    liteOrdark.textContent = "Light mode";
+//   } else {
+//     textAd.textContent = "Light mode is active";
+//      liteOrdark.textContent = "Dark mode";
+//   }
+// };
+// liteOrdark.addEventListener("click", switchTheme);
+//////////////////////////////////////////////////////////
+// const buttonOpen = document.querySelector("#open-modal");
+// const backdroup = document.querySelector("#backdrop");
+// const buttonClose = document.querySelector("#close-modal");
+// const openModal = () => {
+//   backdroup.classList.add("is-open");
+// };
+// buttonOpen.addEventListener("click", openModal);
+
+// const closeModal = () => {
+//   backdroup.classList.remove("is-open");
+// };
+// buttonClose.addEventListener("click", closeModal);
+// document.addEventListener("keydown", (event) => {
+//   if (event.key === "Escape") {
+//     closeModal();
+//   } else if (event.key === "Enter") {
+//     openModal();
+//   }
+// });
+// backdroup.addEventListener("click", (event) => {
+//   if (event.currentTarget === event.target) {
+//     closeModal();
+//   }
+// });
+/////////////////////////////////////////////////////////////////

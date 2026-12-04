@@ -1174,703 +1174,703 @@
 //   roomNumber: 205,
 //   pricePerNight: 1500,
 //   maxGuests: 3,
-//   isBooked: false,
-//   guestName: null,
-//   guests: 0,
-//   nights: 0,
+// //   isBooked: false,
+// //   guestName: null,
+// //   guests: 0,
+// //   nights: 0,
 
-// canBook(guests, nights){
-//   return !this.isBooked && guests > 0 && guests <= this.maxGuests && nights > 0
+// // canBook(guests, nights){
+// //   return !this.isBooked && guests > 0 && guests <= this.maxGuests && nights > 0
   
 
-// },
-// book(name, guests, nights){
+// // },
+// // book(name, guests, nights){
   
-// if (!this.canBook( guests, nights)) {
-//   return false
-// }
-// this.guestName = name;
-// this.guests = guests;
-// this.nights = nights;
-// this.isBooked = true
-// return true
-// },
-// getTotalPrice(){
-// if (!this.isBooked) {
-// return 0 
-// }
-//   return this.pricePerNight * this.nights
+// // if (!this.canBook( guests, nights)) {
+// //   return false
+// // }
+// // this.guestName = name;
+// // this.guests = guests;
+// // this.nights = nights;
+// // this.isBooked = true
+// // return true
+// // },
+// // getTotalPrice(){
+// // if (!this.isBooked) {
+// // return 0 
+// // }
+// //   return this.pricePerNight * this.nights
 
-// },
-// extendStay(nights){
-// if (this.isBooked && nights > 0) {
-//   this.nights += nights
-// }
-// },
-// cancelBooking(){
-// this.isBooked = false;
-// this.guestName = null;
-// this.guests = 0;
-// this.nights = 0;
-// }
-
-
-
-// };
+// // },
+// // extendStay(nights){
+// // if (this.isBooked && nights > 0) {
+// //   this.nights += nights
+// // }
+// // },
+// // cancelBooking(){
+// // this.isBooked = false;
+// // this.guestName = null;
+// // this.guests = 0;
+// // this.nights = 0;
+// // }
 
 
-// console.log(hotelRoom.book("Alex", 4, 3)); // false
-// console.log(hotelRoom.book("Alex", 2, 3)); // true
 
-// console.log(hotelRoom.isBooked); // true
-// console.log(hotelRoom.getTotalPrice()); // 4500
-
-// console.log(hotelRoom.book("John", 1, 2)); // false
-
-// hotelRoom.extendStay(2);
-
-// console.log(hotelRoom.nights); // 5
-// console.log(hotelRoom.getTotalPrice()); // 7500
-
-// hotelRoom.cancelBooking();
-
-// console.log(hotelRoom.isBooked); // false
-// console.log(hotelRoom.guestName); // null
-// console.log(hotelRoom.guests); // 0
-// console.log(hotelRoom.nights); // 0
-// console.log(hotelRoom.getTotalPrice()); // 0
+// // };
 
 
-// const subscription = {
-//   username: "Alex",
-//   balance: 500,
-//   plan: null,
-//   daysLeft: 0,
-//   isActive: false,
+// // console.log(hotelRoom.book("Alex", 4, 3)); // false
+// // console.log(hotelRoom.book("Alex", 2, 3)); // true
 
-//   plans: {
-//     basic: 100,
-//     premium: 250,
-//     family: 400
-//   },
-// deposit(amount){
-// if (amount > 0) {
-//   this.balance += amount
-// }
-// },
-// canSubscribe(plan){
-//  return (
-//     this.plans[plan] !== undefined &&
-//     this.balance >= this.plans[plan] &&
-//     !this.isActive
-//   );
-// },
-// subscribe(plan){
-// if (this.canSubscribe(plan)) {
-// this.balance -= this.plans[plan];
-//   this.plan = plan;
-// this.isActive = true; 
-// this.daysLeft = 30;
-// return true
-// }else{
-//   return false
-// }
-// },
-// passDays(days) {
-//   if (this.isActive && days > 0) {
-//     this.daysLeft -= days;
+// // console.log(hotelRoom.isBooked); // true
+// // console.log(hotelRoom.getTotalPrice()); // 4500
 
-//     if (this.daysLeft <= 0) {
-//       this.cancelSubscription();
-//     }
-//   }
-// },
-// cancelSubscription(){
-// this.isActive = false;
-// this.daysLeft = 0;
-// this.plan = null;
-// }
-// };
+// // console.log(hotelRoom.book("John", 1, 2)); // false
 
-// console.log(subscription.subscribe("premium")); // true
-// console.log(subscription.balance); // 250
-// console.log(subscription.plan); // "premium"
-// console.log(subscription.daysLeft); // 30
-// console.log(subscription.isActive); // true
+// // hotelRoom.extendStay(2);
 
-// console.log(subscription.subscribe("basic")); // false
+// // console.log(hotelRoom.nights); // 5
+// // console.log(hotelRoom.getTotalPrice()); // 7500
 
-// subscription.passDays(10);
+// // hotelRoom.cancelBooking();
 
-// console.log(subscription.daysLeft); // 20
+// // console.log(hotelRoom.isBooked); // false
+// // console.log(hotelRoom.guestName); // null
+// // console.log(hotelRoom.guests); // 0
+// // console.log(hotelRoom.nights); // 0
+// // console.log(hotelRoom.getTotalPrice()); // 0
 
-// subscription.passDays(25);
 
-// console.log(subscription.daysLeft); // 0
-// console.log(subscription.isActive); // false
-// console.log(subscription.plan); // null
+// // const subscription = {
+// //   username: "Alex",
+// //   balance: 500,
+// //   plan: null,
+// //   daysLeft: 0,
+// //   isActive: false,
 
-// console.log(subscription.subscribe("family")); // false
+// //   plans: {
+// //     basic: 100,
+// //     premium: 250,
+// //     family: 400
+// //   },
+// // deposit(amount){
+// // if (amount > 0) {
+// //   this.balance += amount
+// // }
+// // },
+// // canSubscribe(plan){
+// //  return (
+// //     this.plans[plan] !== undefined &&
+// //     this.balance >= this.plans[plan] &&
+// //     !this.isActive
+// //   );
+// // },
+// // subscribe(plan){
+// // if (this.canSubscribe(plan)) {
+// // this.balance -= this.plans[plan];
+// //   this.plan = plan;
+// // this.isActive = true; 
+// // this.daysLeft = 30;
+// // return true
+// // }else{
+// //   return false
+// // }
+// // },
+// // passDays(days) {
+// //   if (this.isActive && days > 0) {
+// //     this.daysLeft -= days;
 
-// subscription.deposit(200);
+// //     if (this.daysLeft <= 0) {
+// //       this.cancelSubscription();
+// //     }
+// //   }
+// // },
+// // cancelSubscription(){
+// // this.isActive = false;
+// // this.daysLeft = 0;
+// // this.plan = null;
+// // }
+// // };
 
-// console.log(subscription.subscribe("family")); // true
-// console.log(subscription.balance); // 50
+// // console.log(subscription.subscribe("premium")); // true
+// // console.log(subscription.balance); // 250
+// // console.log(subscription.plan); // "premium"
+// // console.log(subscription.daysLeft); // 30
+// // console.log(subscription.isActive); // true
 
-// const wishlist = {
-//   products: [
-//     { id: 1, name: "Laptop", price: 25000 },
-//     { id: 2, name: "Mouse", price: 1500 },
-//     { id: 3, name: "Keyboard", price: 3000 }
-//   ],
-// addProduct(product){
-//     const someId = this.products.some((item)=> item.id === product.id);
-//     if (product.price > 0 && !someId) {
-//         this.products.push(product)
-//         return true
-//     }else{
-//         return false
-//     }
+// // console.log(subscription.subscribe("basic")); // false
+
+// // subscription.passDays(10);
+
+// // console.log(subscription.daysLeft); // 20
+
+// // subscription.passDays(25);
+
+// // console.log(subscription.daysLeft); // 0
+// // console.log(subscription.isActive); // false
+// // console.log(subscription.plan); // null
+
+// // console.log(subscription.subscribe("family")); // false
+
+// // subscription.deposit(200);
+
+// // console.log(subscription.subscribe("family")); // true
+// // console.log(subscription.balance); // 50
+
+// // const wishlist = {
+// //   products: [
+// //     { id: 1, name: "Laptop", price: 25000 },
+// //     { id: 2, name: "Mouse", price: 1500 },
+// //     { id: 3, name: "Keyboard", price: 3000 }
+// //   ],
+// // addProduct(product){
+// //     const someId = this.products.some((item)=> item.id === product.id);
+// //     if (product.price > 0 && !someId) {
+// //         this.products.push(product)
+// //         return true
+// //     }else{
+// //         return false
+// //     }
     
-// },
-// removeProduct(productId){
-//  const index = this.products.findIndex((item)=> item.id === productId);
-// if (index !== -1) {
-//     this.products.splice(index, 1)
-//     return true
-// } else {
-//     return false
-// }
-// },
-// getTotalPrice(){
-// const totalPrice = this.products.reduce((total, item)=> item.price + total ,0)
-// return totalPrice
-// },
-// };
+// // },
+// // removeProduct(productId){
+// //  const index = this.products.findIndex((item)=> item.id === productId);
+// // if (index !== -1) {
+// //     this.products.splice(index, 1)
+// //     return true
+// // } else {
+// //     return false
+// // }
+// // },
+// // getTotalPrice(){
+// // const totalPrice = this.products.reduce((total, item)=> item.price + total ,0)
+// // return totalPrice
+// // },
+// // };
 
 
-// console.log(wishlist.getTotalPrice());
-// // 29500
+// // console.log(wishlist.getTotalPrice());
+// // // 29500
 
-// console.log(wishlist.addProduct({
-//   id: 4,
-//   name: "Monitor",
-//   price: 8000
-// }));
-// // true
+// // console.log(wishlist.addProduct({
+// //   id: 4,
+// //   name: "Monitor",
+// //   price: 8000
+// // }));
+// // // true
 
-// console.log(wishlist.addProduct({
-//   id: 2,
-//   name: "Mouse",
-//   price: 1500
-// }));
-// // false
+// // console.log(wishlist.addProduct({
+// //   id: 2,
+// //   name: "Mouse",
+// //   price: 1500
+// // }));
+// // // false
 
-// console.log(wishlist.addProduct({
-//   id: 5,
-//   name: "Headphones",
-//   price: -500
-// }));
-// // false
+// // console.log(wishlist.addProduct({
+// //   id: 5,
+// //   name: "Headphones",
+// //   price: -500
+// // }));
+// // // false
 
-// console.log(wishlist.getTotalPrice());
-// // 37500
+// // console.log(wishlist.getTotalPrice());
+// // // 37500
 
-// console.log(wishlist.removeProduct(1));
-// // true
+// // console.log(wishlist.removeProduct(1));
+// // // true
 
-// console.log(wishlist.removeProduct(99));
-// // false
+// // console.log(wishlist.removeProduct(99));
+// // // false
 
-// console.log(wishlist.getTotalPrice());
-// // 12500
-
-
-// const phoneBook = {
-//   contacts: [
-//     { id: 1, name: "Alex", phone: "0501234567" },
-//     { id: 2, name: "David", phone: "0671234567" },
-//     { id: 3, name: "John", phone: "0931234567" }
-//   ],
-
-//   addContact(contact) {
-// const someId = this.contacts.some((item)=> item.id === contact.id)
-// if (!someId && contact.name !== "" && contact.phone !== "") {
-//     this.contacts.push(contact)
-//     return true
-// } else {
-//     return false
-// }
-//   },
-
-//   removeContact(contactId) {
-// const filterContact = this.contacts.filter((item)=> item.id !== contactId)
-// if (filterContact.length !== this.contacts.length) {
-//     this.contacts = filterContact
-//     return true 
-// } else {
-//     return false
-// }
-//   },
-
-//   changePhone(contactId, newPhone) {
-// const someId = this.contacts.find((item)=> item.id === contactId)
-// if (newPhone !== "" && someId) {
-//     someId.phone = newPhone
-//     return true
-// } else {
-//     return false
-// }
-
-//   }
-// };
-// console.log(phoneBook.addContact({
-//   id: 4,
-//   name: "Max",
-//   phone: "0991234567"
-// })); // true
-
-// console.log(phoneBook.addContact({
-//   id: 1,
-//   name: "Alex",
-//   phone: "0501234567"
-// })); // false
-
-// console.log(phoneBook.addContact({
-//   id: 5,
-//   name: "",
-//   phone: "0991234567"
-// })); // false
-
-// console.log(phoneBook.removeContact(2)); // true
-// console.log(phoneBook.removeContact(99)); // false
-
-// console.log(phoneBook.changePhone(1, "0509999999")); // true
-// console.log(phoneBook.changePhone(99, "0509999999")); // false
-// console.log(phoneBook.changePhone(3, "")); // false
-
-// console.log(phoneBook.contacts);
-// // [
-// //   { id: 1, name: "Alex", phone: "0509999999" },
-// //   { id: 3, name: "John", phone: "0931234567" },
-// //   { id: 4, name: "Max", phone: "0991234567" }
-// // ]
+// // console.log(wishlist.getTotalPrice());
+// // // 12500
 
 
-// const userManager = {
-//   users: [
-//     { id: 1, name: "Alex", isBlocked: false },
-//     { id: 2, name: "David", isBlocked: true },
-//     { id: 3, name: "John", isBlocked: false }
-//   ],
+// // const phoneBook = {
+// //   contacts: [
+// //     { id: 1, name: "Alex", phone: "0501234567" },
+// //     { id: 2, name: "David", phone: "0671234567" },
+// //     { id: 3, name: "John", phone: "0931234567" }
+// //   ],
 
-//   addUser(user) {
-//     const findId = this.users.some((item)=> item.id === user.id)
-//     if (user.name  !== "" && !findId) {
-//         this.users.push(user)
-//         return true
-//     } else {
-//         return false
-//     }
-//   },
+// //   addContact(contact) {
+// // const someId = this.contacts.some((item)=> item.id === contact.id)
+// // if (!someId && contact.name !== "" && contact.phone !== "") {
+// //     this.contacts.push(contact)
+// //     return true
+// // } else {
+// //     return false
+// // }
+// //   },
 
-//   removeUser(userId) {
-//     const filterId = this.users.filter((item)=> item.id !== userId)
-//     if (this.users.length !== filterId.length) {
-//         this.users = filterId
-//         return true;
-//     } else {
-//         return false
-//     }
-//   },
+// //   removeContact(contactId) {
+// // const filterContact = this.contacts.filter((item)=> item.id !== contactId)
+// // if (filterContact.length !== this.contacts.length) {
+// //     this.contacts = filterContact
+// //     return true 
+// // } else {
+// //     return false
+// // }
+// //   },
 
-//   blockUser(userId) {
-//      const findId = this.users.find((item)=> item.id === userId)
-//      if (findId && !findId.isBlocked) {
-//         findId.isBlocked = true;
-//         return true
-//      } else {
-//         return false
-//      }
-//   }
-// };
-// console.log(userManager.addUser({
-//   id: 4,
-//   name: "Max",
-//   isBlocked: false
-// })); // true
+// //   changePhone(contactId, newPhone) {
+// // const someId = this.contacts.find((item)=> item.id === contactId)
+// // if (newPhone !== "" && someId) {
+// //     someId.phone = newPhone
+// //     return true
+// // } else {
+// //     return false
+// // }
 
-// console.log(userManager.addUser({
-//   id: 1,
-//   name: "Alex",
-//   isBlocked: false
-// })); // false
+// //   }
+// // };
+// // console.log(phoneBook.addContact({
+// //   id: 4,
+// //   name: "Max",
+// //   phone: "0991234567"
+// // })); // true
 
-// console.log(userManager.addUser({
-//   id: 5,
-//   name: "",
-//   isBlocked: false
-// })); // false
+// // console.log(phoneBook.addContact({
+// //   id: 1,
+// //   name: "Alex",
+// //   phone: "0501234567"
+// // })); // false
 
-// console.log(userManager.removeUser(3)); // true
-// console.log(userManager.removeUser(99)); // false
+// // console.log(phoneBook.addContact({
+// //   id: 5,
+// //   name: "",
+// //   phone: "0991234567"
+// // })); // false
 
-// console.log(userManager.blockUser(1)); // true
-// console.log(userManager.blockUser(2)); // false
-// console.log(userManager.blockUser(99)); // false
+// // console.log(phoneBook.removeContact(2)); // true
+// // console.log(phoneBook.removeContact(99)); // false
 
-// console.log(userManager.users);
-// // [
-// //   { id: 1, name: "Alex", isBlocked: true },
-// //   { id: 2, name: "David", isBlocked: true },
-// //   { id: 4, name: "Max", isBlocked: false }
-// // ]
+// // console.log(phoneBook.changePhone(1, "0509999999")); // true
+// // console.log(phoneBook.changePhone(99, "0509999999")); // false
+// // console.log(phoneBook.changePhone(3, "")); // false
 
-
-
-// const warehouse = {
-//   products: [
-//     { id: 1, name: "Laptop", quantity: 10 },
-//     { id: 2, name: "Monitor", quantity: 5 },
-//     { id: 3, name: "Keyboard", quantity: 15 }
-//   ],
-
-//  addProduct(product){
-// const  filterProduct = this.products.find((item)=> item.id === product.id)
-// if (product.name !== "" && product.quantity > 0 && !filterProduct) {
-//   this.products.push(product)
-//   return true;
-
-// }else{
-//   return false
-// }
-
-//  },
-
-// removeProduct(productId){
-// const  filterProduct = this.products.filter((item)=> item.id !== productId)
-// if (this.products.length !== filterProduct.length) {
-//   this.products = filterProduct
-//   return true;
-// } else {
-//   return false;
-// }
-// },
-// updateQuantity(productId, quantity){
-// const  filterProduct = this.products.find((item)=> item.id === productId)
-// if (quantity >= 0 && filterProduct) {
-//   filterProduct.quantity = quantity
-//   return true
-// } else {
-//   return false
-// }
-// }
-
-// };
-// console.log(warehouse.addProduct({
-//   id: 4,
-//   name: "Mouse",
-//   quantity: 20
-// })); // true
-
-// console.log(warehouse.addProduct({
-//   id: 1,
-//   name: "Laptop",
-//   quantity: 5
-// })); // false
-
-// console.log(warehouse.addProduct({
-//   id: 5,
-//   name: "Headphones",
-//   quantity: -3
-// })); // false
-
-// console.log(warehouse.removeProduct(2)); // true
-// console.log(warehouse.removeProduct(99)); // false
-
-// console.log(warehouse.updateQuantity(1, 25)); // true
-// console.log(warehouse.updateQuantity(3, 0)); // true
-// console.log(warehouse.updateQuantity(1, -5)); // false
-// console.log(warehouse.updateQuantity(99, 10)); // false
-
-// console.log(warehouse.products);
-
-// // [
-// //   { id: 1, name: "Laptop", quantity: 25 },
-// //   { id: 3, name: "Keyboard", quantity: 0 },
-// //   { id: 4, name: "Mouse", quantity: 20 }
-// // ]
+// // console.log(phoneBook.contacts);
+// // // [
+// // //   { id: 1, name: "Alex", phone: "0509999999" },
+// // //   { id: 3, name: "John", phone: "0931234567" },
+// // //   { id: 4, name: "Max", phone: "0991234567" }
+// // // ]
 
 
-// const playlist = {
-//   songs: [
-//     { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
-//     { id: 2, title: "Believer", duration: 204, isFavorite: true },
-//     { id: 3, title: "Counting Stars", duration: 257, isFavorite: false }
-//   ],
+// // const userManager = {
+// //   users: [
+// //     { id: 1, name: "Alex", isBlocked: false },
+// //     { id: 2, name: "David", isBlocked: true },
+// //     { id: 3, name: "John", isBlocked: false }
+// //   ],
 
-//   addSong(song) {
-// const filterMusic = this.songs.filter((item)=> item.id !== song.id)
-// if (this.songs.length === filterMusic.length && song.title !== "" && song.duration > 0) {
-//   this.songs.push(song)
-//   return true
-// } else {
-//   return false
-// }
-//   },
+// //   addUser(user) {
+// //     const findId = this.users.some((item)=> item.id === user.id)
+// //     if (user.name  !== "" && !findId) {
+// //         this.users.push(user)
+// //         return true
+// //     } else {
+// //         return false
+// //     }
+// //   },
 
-//   removeSong(songId) {
-// const filterMusic = this.songs.filter((item)=> item.id !== songId)
-// if (this.songs.length !== filterMusic.length) {
-//   this.songs = filterMusic
-//   return true 
-// } else {
-//   return false
-// }
-//   },
+// //   removeUser(userId) {
+// //     const filterId = this.users.filter((item)=> item.id !== userId)
+// //     if (this.users.length !== filterId.length) {
+// //         this.users = filterId
+// //         return true;
+// //     } else {
+// //         return false
+// //     }
+// //   },
 
-//   toggleFavorite(songId) {
-// const favoriteMusic = this.songs.find((item)=>item.id === songId);
-// if (favoriteMusic) {
-//   favoriteMusic.isFavorite = !favoriteMusic.isFavorite;
-// return true
+// //   blockUser(userId) {
+// //      const findId = this.users.find((item)=> item.id === userId)
+// //      if (findId && !findId.isBlocked) {
+// //         findId.isBlocked = true;
+// //         return true
+// //      } else {
+// //         return false
+// //      }
+// //   }
+// // };
+// // console.log(userManager.addUser({
+// //   id: 4,
+// //   name: "Max",
+// //   isBlocked: false
+// // })); // true
 
-// }else {
-//   return false
-// }
+// // console.log(userManager.addUser({
+// //   id: 1,
+// //   name: "Alex",
+// //   isBlocked: false
+// // })); // false
 
-// }
-// }
+// // console.log(userManager.addUser({
+// //   id: 5,
+// //   name: "",
+// //   isBlocked: false
+// // })); // false
 
-// console.log(playlist.addSong({
-//   id: 4,
-//   title: "In The End",
-//   duration: 216,
-//   isFavorite: false
-// })); // true
+// // console.log(userManager.removeUser(3)); // true
+// // console.log(userManager.removeUser(99)); // false
 
-// console.log(playlist.addSong({
-//   id: 1,
-//   title: "Blinding Lights",
-//   duration: 200,
-//   isFavorite: false
-// })); // false
+// // console.log(userManager.blockUser(1)); // true
+// // console.log(userManager.blockUser(2)); // false
+// // console.log(userManager.blockUser(99)); // false
 
-// console.log(playlist.addSong({
-//   id: 5,
-//   title: "Numb",
-//   duration: -10,
-//   isFavorite: false
-// })); // false
+// // console.log(userManager.users);
+// // // [
+// // //   { id: 1, name: "Alex", isBlocked: true },
+// // //   { id: 2, name: "David", isBlocked: true },
+// // //   { id: 4, name: "Max", isBlocked: false }
+// // // ]
 
-// console.log(playlist.removeSong(3)); // true
-// console.log(playlist.removeSong(99)); // false
 
-// console.log(playlist.toggleFavorite(1)); // true
-// console.log(playlist.songs[0].isFavorite); // true
 
-// console.log(playlist.toggleFavorite(1)); // true
-// console.log(playlist.songs[0].isFavorite); // false
+// // const warehouse = {
+// //   products: [
+// //     { id: 1, name: "Laptop", quantity: 10 },
+// //     { id: 2, name: "Monitor", quantity: 5 },
+// //     { id: 3, name: "Keyboard", quantity: 15 }
+// //   ],
 
-// console.log(playlist.toggleFavorite(99)); // false
+// //  addProduct(product){
+// // const  filterProduct = this.products.find((item)=> item.id === product.id)
+// // if (product.name !== "" && product.quantity > 0 && !filterProduct) {
+// //   this.products.push(product)
+// //   return true;
 
-// console.log(playlist.songs);
-// // [
-// //   { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
-// //   { id: 2, title: "Believer", duration: 204, isFavorite: true },
-// //   { id: 4, title: "In The End", duration: 216, isFavorite: false }
-// // ]
-/*Task-1*/
-// Дано масив чисел [1, 2, 3, 4, 5]. Створіть новий масив, що містить
-// квадрати кожного елементу вхідного масиву.
-// Очікуваний результат: [1, 4, 9, 16, 25].
+// // }else{
+// //   return false
+// // }
 
-// const numbers = [1, 2, 3, 4, 5];
-// const result = (numbers)=> {
+// //  },
+
+// // removeProduct(productId){
+// // const  filterProduct = this.products.filter((item)=> item.id !== productId)
+// // if (this.products.length !== filterProduct.length) {
+// //   this.products = filterProduct
+// //   return true;
+// // } else {
+// //   return false;
+// // }
+// // },
+// // updateQuantity(productId, quantity){
+// // const  filterProduct = this.products.find((item)=> item.id === productId)
+// // if (quantity >= 0 && filterProduct) {
+// //   filterProduct.quantity = quantity
+// //   return true
+// // } else {
+// //   return false
+// // }
+// // }
+
+// // };
+// // console.log(warehouse.addProduct({
+// //   id: 4,
+// //   name: "Mouse",
+// //   quantity: 20
+// // })); // true
+
+// // console.log(warehouse.addProduct({
+// //   id: 1,
+// //   name: "Laptop",
+// //   quantity: 5
+// // })); // false
+
+// // console.log(warehouse.addProduct({
+// //   id: 5,
+// //   name: "Headphones",
+// //   quantity: -3
+// // })); // false
+
+// // console.log(warehouse.removeProduct(2)); // true
+// // console.log(warehouse.removeProduct(99)); // false
+
+// // console.log(warehouse.updateQuantity(1, 25)); // true
+// // console.log(warehouse.updateQuantity(3, 0)); // true
+// // console.log(warehouse.updateQuantity(1, -5)); // false
+// // console.log(warehouse.updateQuantity(99, 10)); // false
+
+// // console.log(warehouse.products);
+
+// // // [
+// // //   { id: 1, name: "Laptop", quantity: 25 },
+// // //   { id: 3, name: "Keyboard", quantity: 0 },
+// // //   { id: 4, name: "Mouse", quantity: 20 }
+// // // ]
+
+
+// // const playlist = {
+// //   songs: [
+// //     { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
+// //     { id: 2, title: "Believer", duration: 204, isFavorite: true },
+// //     { id: 3, title: "Counting Stars", duration: 257, isFavorite: false }
+// //   ],
+
+// //   addSong(song) {
+// // const filterMusic = this.songs.filter((item)=> item.id !== song.id)
+// // if (this.songs.length === filterMusic.length && song.title !== "" && song.duration > 0) {
+// //   this.songs.push(song)
+// //   return true
+// // } else {
+// //   return false
+// // }
+// //   },
+
+// //   removeSong(songId) {
+// // const filterMusic = this.songs.filter((item)=> item.id !== songId)
+// // if (this.songs.length !== filterMusic.length) {
+// //   this.songs = filterMusic
+// //   return true 
+// // } else {
+// //   return false
+// // }
+// //   },
+
+// //   toggleFavorite(songId) {
+// // const favoriteMusic = this.songs.find((item)=>item.id === songId);
+// // if (favoriteMusic) {
+// //   favoriteMusic.isFavorite = !favoriteMusic.isFavorite;
+// // return true
+
+// // }else {
+// //   return false
+// // }
+
+// // }
+// // }
+
+// // console.log(playlist.addSong({
+// //   id: 4,
+// //   title: "In The End",
+// //   duration: 216,
+// //   isFavorite: false
+// // })); // true
+
+// // console.log(playlist.addSong({
+// //   id: 1,
+// //   title: "Blinding Lights",
+// //   duration: 200,
+// //   isFavorite: false
+// // })); // false
+
+// // console.log(playlist.addSong({
+// //   id: 5,
+// //   title: "Numb",
+// //   duration: -10,
+// //   isFavorite: false
+// // })); // false
+
+// // console.log(playlist.removeSong(3)); // true
+// // console.log(playlist.removeSong(99)); // false
+
+// // console.log(playlist.toggleFavorite(1)); // true
+// // console.log(playlist.songs[0].isFavorite); // true
+
+// // console.log(playlist.toggleFavorite(1)); // true
+// // console.log(playlist.songs[0].isFavorite); // false
+
+// // console.log(playlist.toggleFavorite(99)); // false
+
+// // console.log(playlist.songs);
+// // // [
+// // //   { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
+// // //   { id: 2, title: "Believer", duration: 204, isFavorite: true },
+// // //   { id: 4, title: "In The End", duration: 216, isFavorite: false }
+// // // ]
+// /*Task-1*/
+// // Дано масив чисел [1, 2, 3, 4, 5]. Створіть новий масив, що містить
+// // квадрати кожного елементу вхідного масиву.
+// // Очікуваний результат: [1, 4, 9, 16, 25].
+
+// // const numbers = [1, 2, 3, 4, 5];
+// // const result = (numbers)=> {
   
-// return numbers
-// .map((item)=> {
-//   return item * item
-// })
+// // return numbers
+// // .map((item)=> {
+// //   return item * item
+// // })
 
-// }
-// console.log(result(numbers));
+// // }
+// // console.log(result(numbers));
 
-/*Task-2*/
-// Дано масив об'єктів. Створіть новий масив, що містить всі значення
-// з масивів values кожного об'єкту, збережених в одному масиві.
-// Очікуваний результат: [1, 2, 3, 4, 5, 6, 7, 8, 9].
+// /*Task-2*/
+// // Дано масив об'єктів. Створіть новий масив, що містить всі значення
+// // з масивів values кожного об'єкту, збережених в одному масиві.
+// // Очікуваний результат: [1, 2, 3, 4, 5, 6, 7, 8, 9].
 
-const data = [
- { id: 1, values: [1, 2, 3] },
- { id: 2, values: [4, 5, 6] },
- { id: 3, values: [7, 8, 9] },
-];
-const resultArr = data =>  data.flatMap((item)=> item.values)
-
-
-console.log(resultArr(data));
+// const data = [
+//  { id: 1, values: [1, 2, 3] },
+//  { id: 2, values: [4, 5, 6] },
+//  { id: 3, values: [7, 8, 9] },
+// ];
+// const resultArr = data =>  data.flatMap((item)=> item.values)
 
 
-/*Task-3*/
-// Дано масив об'єктів.
-// Перевірте, чи є хоча б один об'єкт з віком менше 20 років.
-// Очікуваний результат: true.
-
-const people = [
- { name: 'John', age: 27 },
- { name: 'Jane', age: 31 },
- { name: 'Bob', age: 19 },
-];
-
-const somePiple = (people) => people.some((item) => item.age < 20)
-console.log(somePiple(people));
+// console.log(resultArr(data));
 
 
-/*Task-4*/
-// Дано масив чисел [2, 4, 6, 8, 10].
-// Перевірте, чи є кожен елемент масиву парним. Очікуваний результат: true.
+// /*Task-3*/
+// // Дано масив об'єктів.
+// // Перевірте, чи є хоча б один об'єкт з віком менше 20 років.
+// // Очікуваний результат: true.
 
-// const numbers = [2, 4, 6, 8, 10];
-// const array = (numbers) => numbers.every((item)=> item % 2 === 0)
-// console.log(array(numbers));
+// const people = [
+//  { name: 'John', age: 27 },
+//  { name: 'Jane', age: 31 },
+//  { name: 'Bob', age: 19 },
+// ];
 
-/*Task-5*/
-// Знайдіть перше непарне число
-
-// const numbers = [2, 1, 6, 8, 9, 10, 12];
-
-// const Arrays = (numbers) => numbers.find((item)=> item %2 === 0)
-// console.log(Arrays(numbers));
-
-/*Task-6*/
-// Відсортуйте масив чисел [4, 2, 5, 1, 3]
-// у порядку зростання. Очікуваний результат: [1, 2, 3, 4, 5].
-
-const numbersArray = [4, 2, 5, 1, 3];
-const mathMax = (numbersArray) => numbersArray.toSorted((a, b )=> a - b)
-console.log(mathMax(numbersArray));
-
-/*Task-7*/
-// Відсортуйте масив рядків ["banana", "orange", "apple", "pear"]
-//  у порядку алфавіту.
-// Очікуваний результат: ["apple", "banana", "orange", "pear"].
-
-const stringArray = ['banana', 'orange', 'apple', 'pear'];
-
-const fruit = (stringArray) => stringArray.toSorted((a, b)=> a.localeCompare(b))
-console.log(fruit(stringArray));
+// const somePiple = (people) => people.some((item) => item.age < 20)
+// console.log(somePiple(people));
 
 
-/*Task-8*/
-//  Відсортуйте масив об'єктів за віком у порядку зростання.
-// Очікуваний результат: [{name: "Bob", age: 19}, {name: "John", age: 27}, {name: "Jane", age: 31}].
+// /*Task-4*/
+// // Дано масив чисел [2, 4, 6, 8, 10].
+// // Перевірте, чи є кожен елемент масиву парним. Очікуваний результат: true.
 
-const users = [
- { name: 'John', age: 27 },
- { name: 'Jane', age: 31 },
- { name: 'Bob', age: 19 },
-];
+// // const numbers = [2, 4, 6, 8, 10];
+// // const array = (numbers) => numbers.every((item)=> item % 2 === 0)
+// // console.log(array(numbers));
 
-const filterUser = (users) => users.toSorted((a, b)=> a.age - b.age)
+// /*Task-5*/
+// // Знайдіть перше непарне число
 
-console.log(filterUser(users));
+// // const numbers = [2, 1, 6, 8, 9, 10, 12];
 
-/*Task-9*/
-// Дано масив об'єктів.
-// Створіть новий масив, що містить тільки об'єкти, в яких
-// вік більше 20 років.
-// Очікуваний результат: [{name: "John", age: 27}, {name: "Jane", age: 31}]
+// // const Arrays = (numbers) => numbers.find((item)=> item %2 === 0)
+// // console.log(Arrays(numbers));
 
-const user = [
- { name: 'John', age: 27 },
- { name: 'Jane', age: 31 },
- { name: 'Bob', age: 19 },
-]
+// /*Task-6*/
+// // Відсортуйте масив чисел [4, 2, 5, 1, 3]
+// // у порядку зростання. Очікуваний результат: [1, 2, 3, 4, 5].
 
-const userAge = (user) => user.filter((item)=> item.age >= 20);
-console.log(userAge(user));
+// const numbersArray = [4, 2, 5, 1, 3];
+// const mathMax = (numbersArray) => numbersArray.toSorted((a, b )=> a - b)
+// console.log(mathMax(numbersArray));
 
+// /*Task-7*/
+// // Відсортуйте масив рядків ["banana", "orange", "apple", "pear"]
+// //  у порядку алфавіту.
+// // Очікуваний результат: ["apple", "banana", "orange", "pear"].
 
-/*Task-10*/
-// Дано масив чисел [1, 2, 3, 4, 5].
-// Застосуйте метод для обчислення суми елементів масиву.
+// const stringArray = ['banana', 'orange', 'apple', 'pear'];
 
-// const numbers = [1, 2, 3, 4, 5];
-
-// const sumNumber = (numbers) => numbers.reduce((total, item)=> total + item ,0)
-// console.log(sumNumber(numbers));
-
-/*Task-11*/
-// Напишіть дві функції
-// letMeSeeYourName(callback) - запитує ім"я користувача через prompt та викликає callback функцію
-// greet(name) - колбек, що приймає ім"я та виводить у консоль рядок "Привіт < name > "
-// Потрібно реалізувати перевірку, що prompt не порожній
-
-// const  letMeSeeYourName = (callback) => {
-// const yourName = prompt("Як вас звати?")
-// if (yourName !== "" && yourName !== null) {
-// callback(yourName)
-// }
-// };
-// const greet = (name) =>{
-// console.log(`Привіт ${name}`);
-// }
-// letMeSeeYourName(greet)
+// const fruit = (stringArray) => stringArray.toSorted((a, b)=> a.localeCompare(b))
+// console.log(fruit(stringArray));
 
 
-/*Task-12*/
-//Дано масив чисел:
+// /*Task-8*/
+// //  Відсортуйте масив об'єктів за віком у порядку зростання.
+// // Очікуваний результат: [{name: "Bob", age: 19}, {name: "John", age: 27}, {name: "Jane", age: 31}].
 
-const numbers = [10, 25, 48, 7, 32, 18];
-// //Завдання: Знайдіть найбільше число за допомогою reduce.
-// //Очікуваний результат:
-// //48
-const maxNumber = (numbers) => numbers.reduce((max, item) => Math.max(max, item))
-console.log(maxNumber(numbers));
+// const users = [
+//  { name: 'John', age: 27 },
+//  { name: 'Jane', age: 31 },
+//  { name: 'Bob', age: 19 },
+// ];
 
-/*Task-13*/
-//Підрахунок кількості повторень
-//Дано масив:
-const fruits = ['apple', 'banana', 'apple', 'orange', 'banana', 'apple'];
-// //Завдання: За допомогою reduce підрахуйте, скільки разів кожен фрукт зустрічається в масиві.
-// //Очікуваний результат:
-// //{
-//  // apple: 3,
-//  // banana: 2,
-//  // orange: 1
-// //}
- const fruitReplace = (fruits) =>{
-  const result = fruits
-  .reduce((total, item)=>{
-    if (total[item]) {
-    total[item] += 1
-    }else{
-    total[item] = 1
-    }
-   return total
-  },{})
-  return result;
- };
- console.log(fruitReplace(fruits));
+// const filterUser = (users) => users.toSorted((a, b)=> a.age - b.age)
+
+// console.log(filterUser(users));
+
+// /*Task-9*/
+// // Дано масив об'єктів.
+// // Створіть новий масив, що містить тільки об'єкти, в яких
+// // вік більше 20 років.
+// // Очікуваний результат: [{name: "John", age: 27}, {name: "Jane", age: 31}]
+
+// const user = [
+//  { name: 'John', age: 27 },
+//  { name: 'Jane', age: 31 },
+//  { name: 'Bob', age: 19 },
+// ]
+
+// const userAge = (user) => user.filter((item)=> item.age >= 20);
+// console.log(userAge(user));
+
+
+// /*Task-10*/
+// // Дано масив чисел [1, 2, 3, 4, 5].
+// // Застосуйте метод для обчислення суми елементів масиву.
+
+// // const numbers = [1, 2, 3, 4, 5];
+
+// // const sumNumber = (numbers) => numbers.reduce((total, item)=> total + item ,0)
+// // console.log(sumNumber(numbers));
+
+// /*Task-11*/
+// // Напишіть дві функції
+// // letMeSeeYourName(callback) - запитує ім"я користувача через prompt та викликає callback функцію
+// // greet(name) - колбек, що приймає ім"я та виводить у консоль рядок "Привіт < name > "
+// // Потрібно реалізувати перевірку, що prompt не порожній
+
+// // const  letMeSeeYourName = (callback) => {
+// // const yourName = prompt("Як вас звати?")
+// // if (yourName !== "" && yourName !== null) {
+// // callback(yourName)
+// // }
+// // };
+// // const greet = (name) =>{
+// // console.log(`Привіт ${name}`);
+// // }
+// // letMeSeeYourName(greet)
+
+
+// /*Task-12*/
+// //Дано масив чисел:
+
+// const numbers = [10, 25, 48, 7, 32, 18];
+// // //Завдання: Знайдіть найбільше число за допомогою reduce.
+// // //Очікуваний результат:
+// // //48
+// const maxNumber = (numbers) => numbers.reduce((max, item) => Math.max(max, item))
+// console.log(maxNumber(numbers));
+
+// /*Task-13*/
+// //Підрахунок кількості повторень
+// //Дано масив:
+// const fruits = ['apple', 'banana', 'apple', 'orange', 'banana', 'apple'];
+// // //Завдання: За допомогою reduce підрахуйте, скільки разів кожен фрукт зустрічається в масиві.
+// // //Очікуваний результат:
+// // //{
+// //  // apple: 3,
+// //  // banana: 2,
+// //  // orange: 1
+// // //}
+//  const fruitReplace = (fruits) =>{
+//   const result = fruits
+//   .reduce((total, item)=>{
+//     if (total[item]) {
+//     total[item] += 1
+//     }else{
+//     total[item] = 1
+//     }
+//    return total
+//   },{})
+//   return result;
+//  };
+//  console.log(fruitReplace(fruits));
  
 
- /*Task-14*/
-//Згладження вкладеного масиву
-//Дано вкладений масив:
+//  /*Task-14*/
+// //Згладження вкладеного масиву
+// //Дано вкладений масив:
 
-const nestedArray = [[1, 2], [3, 4], [5, 6]];
-// //Завдання: За допомогою reduce перетворіть вкладений масив у плаский.
-// //Очікуваний результат:
-// //[1, 2, 3, 4, 5, 6]
+// const nestedArray = [[1, 2], [3, 4], [5, 6]];
+// // //Завдання: За допомогою reduce перетворіть вкладений масив у плаский.
+// // //Очікуваний результат:
+// // //[1, 2, 3, 4, 5, 6]
 
-const roadArray = (nestedArray) =>{
-  return nestedArray
-  .reduce((total, item)=>{
-return [...total, ...item]
-  },[])
-}
-console.log(roadArray(nestedArray));
+// const roadArray = (nestedArray) =>{
+//   return nestedArray
+//   .reduce((total, item)=>{
+// return [...total, ...item]
+//   },[])
+// }
+// console.log(roadArray(nestedArray));
 
 
 /*Task-15*/
@@ -1922,11 +1922,11 @@ console.log(roadArray(nestedArray));
 // console.log(triple(10)); // 30
 
 
-const  createMultiplier = (multiplier) =>{
-return (num) => num * multiplier
-};
+// const  createMultiplier = (multiplier) =>{
+// return (num) => num * multiplier
+// };
 
-const double = createMultiplier(2);
-const triple = createMultiplier(3);
-console.log(double(10)); // 20
-console.log(triple(10)); // 30
+// const double = createMultiplier(2);
+// const triple = createMultiplier(3);
+// console.log(double(10)); // 20
+// console.log(triple(10)); // 30
