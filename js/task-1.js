@@ -1602,81 +1602,331 @@
 // // ]
 
 
-const playlist = {
-  songs: [
-    { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
-    { id: 2, title: "Believer", duration: 204, isFavorite: true },
-    { id: 3, title: "Counting Stars", duration: 257, isFavorite: false }
-  ],
+// const playlist = {
+//   songs: [
+//     { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
+//     { id: 2, title: "Believer", duration: 204, isFavorite: true },
+//     { id: 3, title: "Counting Stars", duration: 257, isFavorite: false }
+//   ],
 
-  addSong(song) {
-const filterMusic = this.songs.filter((item)=> item.id !== song.id)
-if (this.songs.length === filterMusic.length && song.title !== "" && song.duration > 0) {
-  this.songs.push(song)
-  return true
-} else {
-  return false
+//   addSong(song) {
+// const filterMusic = this.songs.filter((item)=> item.id !== song.id)
+// if (this.songs.length === filterMusic.length && song.title !== "" && song.duration > 0) {
+//   this.songs.push(song)
+//   return true
+// } else {
+//   return false
+// }
+//   },
+
+//   removeSong(songId) {
+// const filterMusic = this.songs.filter((item)=> item.id !== songId)
+// if (this.songs.length !== filterMusic.length) {
+//   this.songs = filterMusic
+//   return true 
+// } else {
+//   return false
+// }
+//   },
+
+//   toggleFavorite(songId) {
+// const favoriteMusic = this.songs.find((item)=>item.id === songId);
+// if (favoriteMusic) {
+//   favoriteMusic.isFavorite = !favoriteMusic.isFavorite;
+// return true
+
+// }else {
+//   return false
+// }
+
+// }
+// }
+
+// console.log(playlist.addSong({
+//   id: 4,
+//   title: "In The End",
+//   duration: 216,
+//   isFavorite: false
+// })); // true
+
+// console.log(playlist.addSong({
+//   id: 1,
+//   title: "Blinding Lights",
+//   duration: 200,
+//   isFavorite: false
+// })); // false
+
+// console.log(playlist.addSong({
+//   id: 5,
+//   title: "Numb",
+//   duration: -10,
+//   isFavorite: false
+// })); // false
+
+// console.log(playlist.removeSong(3)); // true
+// console.log(playlist.removeSong(99)); // false
+
+// console.log(playlist.toggleFavorite(1)); // true
+// console.log(playlist.songs[0].isFavorite); // true
+
+// console.log(playlist.toggleFavorite(1)); // true
+// console.log(playlist.songs[0].isFavorite); // false
+
+// console.log(playlist.toggleFavorite(99)); // false
+
+// console.log(playlist.songs);
+// // [
+// //   { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
+// //   { id: 2, title: "Believer", duration: 204, isFavorite: true },
+// //   { id: 4, title: "In The End", duration: 216, isFavorite: false }
+// // ]
+/*Task-1*/
+// Дано масив чисел [1, 2, 3, 4, 5]. Створіть новий масив, що містить
+// квадрати кожного елементу вхідного масиву.
+// Очікуваний результат: [1, 4, 9, 16, 25].
+
+// const numbers = [1, 2, 3, 4, 5];
+// const result = (numbers)=> {
+  
+// return numbers
+// .map((item)=> {
+//   return item * item
+// })
+
+// }
+// console.log(result(numbers));
+
+/*Task-2*/
+// Дано масив об'єктів. Створіть новий масив, що містить всі значення
+// з масивів values кожного об'єкту, збережених в одному масиві.
+// Очікуваний результат: [1, 2, 3, 4, 5, 6, 7, 8, 9].
+
+const data = [
+ { id: 1, values: [1, 2, 3] },
+ { id: 2, values: [4, 5, 6] },
+ { id: 3, values: [7, 8, 9] },
+];
+const resultArr = data =>  data.flatMap((item)=> item.values)
+
+
+console.log(resultArr(data));
+
+
+/*Task-3*/
+// Дано масив об'єктів.
+// Перевірте, чи є хоча б один об'єкт з віком менше 20 років.
+// Очікуваний результат: true.
+
+const people = [
+ { name: 'John', age: 27 },
+ { name: 'Jane', age: 31 },
+ { name: 'Bob', age: 19 },
+];
+
+const somePiple = (people) => people.some((item) => item.age < 20)
+console.log(somePiple(people));
+
+
+/*Task-4*/
+// Дано масив чисел [2, 4, 6, 8, 10].
+// Перевірте, чи є кожен елемент масиву парним. Очікуваний результат: true.
+
+// const numbers = [2, 4, 6, 8, 10];
+// const array = (numbers) => numbers.every((item)=> item % 2 === 0)
+// console.log(array(numbers));
+
+/*Task-5*/
+// Знайдіть перше непарне число
+
+// const numbers = [2, 1, 6, 8, 9, 10, 12];
+
+// const Arrays = (numbers) => numbers.find((item)=> item %2 === 0)
+// console.log(Arrays(numbers));
+
+/*Task-6*/
+// Відсортуйте масив чисел [4, 2, 5, 1, 3]
+// у порядку зростання. Очікуваний результат: [1, 2, 3, 4, 5].
+
+const numbersArray = [4, 2, 5, 1, 3];
+const mathMax = (numbersArray) => numbersArray.toSorted((a, b )=> a - b)
+console.log(mathMax(numbersArray));
+
+/*Task-7*/
+// Відсортуйте масив рядків ["banana", "orange", "apple", "pear"]
+//  у порядку алфавіту.
+// Очікуваний результат: ["apple", "banana", "orange", "pear"].
+
+const stringArray = ['banana', 'orange', 'apple', 'pear'];
+
+const fruit = (stringArray) => stringArray.toSorted((a, b)=> a.localeCompare(b))
+console.log(fruit(stringArray));
+
+
+/*Task-8*/
+//  Відсортуйте масив об'єктів за віком у порядку зростання.
+// Очікуваний результат: [{name: "Bob", age: 19}, {name: "John", age: 27}, {name: "Jane", age: 31}].
+
+const users = [
+ { name: 'John', age: 27 },
+ { name: 'Jane', age: 31 },
+ { name: 'Bob', age: 19 },
+];
+
+const filterUser = (users) => users.toSorted((a, b)=> a.age - b.age)
+
+console.log(filterUser(users));
+
+/*Task-9*/
+// Дано масив об'єктів.
+// Створіть новий масив, що містить тільки об'єкти, в яких
+// вік більше 20 років.
+// Очікуваний результат: [{name: "John", age: 27}, {name: "Jane", age: 31}]
+
+const user = [
+ { name: 'John', age: 27 },
+ { name: 'Jane', age: 31 },
+ { name: 'Bob', age: 19 },
+]
+
+const userAge = (user) => user.filter((item)=> item.age >= 20);
+console.log(userAge(user));
+
+
+/*Task-10*/
+// Дано масив чисел [1, 2, 3, 4, 5].
+// Застосуйте метод для обчислення суми елементів масиву.
+
+// const numbers = [1, 2, 3, 4, 5];
+
+// const sumNumber = (numbers) => numbers.reduce((total, item)=> total + item ,0)
+// console.log(sumNumber(numbers));
+
+/*Task-11*/
+// Напишіть дві функції
+// letMeSeeYourName(callback) - запитує ім"я користувача через prompt та викликає callback функцію
+// greet(name) - колбек, що приймає ім"я та виводить у консоль рядок "Привіт < name > "
+// Потрібно реалізувати перевірку, що prompt не порожній
+
+// const  letMeSeeYourName = (callback) => {
+// const yourName = prompt("Як вас звати?")
+// if (yourName !== "" && yourName !== null) {
+// callback(yourName)
+// }
+// };
+// const greet = (name) =>{
+// console.log(`Привіт ${name}`);
+// }
+// letMeSeeYourName(greet)
+
+
+/*Task-12*/
+//Дано масив чисел:
+
+const numbers = [10, 25, 48, 7, 32, 18];
+// //Завдання: Знайдіть найбільше число за допомогою reduce.
+// //Очікуваний результат:
+// //48
+const maxNumber = (numbers) => numbers.reduce((max, item) => Math.max(max, item))
+console.log(maxNumber(numbers));
+
+/*Task-13*/
+//Підрахунок кількості повторень
+//Дано масив:
+const fruits = ['apple', 'banana', 'apple', 'orange', 'banana', 'apple'];
+// //Завдання: За допомогою reduce підрахуйте, скільки разів кожен фрукт зустрічається в масиві.
+// //Очікуваний результат:
+// //{
+//  // apple: 3,
+//  // banana: 2,
+//  // orange: 1
+// //}
+ const fruitReplace = (fruits) =>{
+  const result = fruits
+  .reduce((total, item)=>{
+    if (total[item]) {
+    total[item] += 1
+    }else{
+    total[item] = 1
+    }
+   return total
+  },{})
+  return result;
+ };
+ console.log(fruitReplace(fruits));
+ 
+
+ /*Task-14*/
+//Згладження вкладеного масиву
+//Дано вкладений масив:
+
+const nestedArray = [[1, 2], [3, 4], [5, 6]];
+// //Завдання: За допомогою reduce перетворіть вкладений масив у плаский.
+// //Очікуваний результат:
+// //[1, 2, 3, 4, 5, 6]
+
+const roadArray = (nestedArray) =>{
+  return nestedArray
+  .reduce((total, item)=>{
+return [...total, ...item]
+  },[])
 }
-  },
+console.log(roadArray(nestedArray));
 
-  removeSong(songId) {
-const filterMusic = this.songs.filter((item)=> item.id !== songId)
-if (this.songs.length !== filterMusic.length) {
-  this.songs = filterMusic
-  return true 
-} else {
-  return false
-}
-  },
 
-  toggleFavorite(songId) {
-const favoriteMusic = this.songs.find((item)=>item.id === songId);
-if (favoriteMusic) {
-  favoriteMusic.isFavorite = !favoriteMusic.isFavorite;
-return true
+/*Task-15*/
+// Створи функцію savePassword(password), яка приймає пароль
+// та повертає внутрішню функцію.
+//
+// Внутрішня функція повинна приймати аргумент input
+// і перевіряти, чи збігається він зі збереженим паролем.
+//
+// Якщо паролі збігаються — повернути true,
+// якщо ні — повернути false.
+//
+// Використай замикання (Closure).
 
-}else {
-  return false
-}
+// Приклад використання:
+// const checkPassword = savePassword("qwerty");
 
-}
-}
+// console.log(checkPassword("qwerty")); // true
+// console.log(checkPassword("12345"));  // false
 
-console.log(playlist.addSong({
-  id: 4,
-  title: "In The End",
-  duration: 216,
-  isFavorite: false
-})); // true
+// const savePassword = (password) =>{
+//   return (input) => {
+//     if (input === password) {
+//       return true
+//     } else {
+//       return false
+//     }
+//   }
+// }
 
-console.log(playlist.addSong({
-  id: 1,
-  title: "Blinding Lights",
-  duration: 200,
-  isFavorite: false
-})); // false
+// const checkPassword = savePassword("qwerty");
 
-console.log(playlist.addSong({
-  id: 5,
-  title: "Numb",
-  duration: -10,
-  isFavorite: false
-})); // false
+// console.log(checkPassword("qwerty")); // true
+// console.log(checkPassword("12345"));  // false
 
-console.log(playlist.removeSong(3)); // true
-console.log(playlist.removeSong(99)); // false
 
-console.log(playlist.toggleFavorite(1)); // true
-console.log(playlist.songs[0].isFavorite); // true
 
-console.log(playlist.toggleFavorite(1)); // true
-console.log(playlist.songs[0].isFavorite); // false
+// Створи функцію createMultiplier(multiplier),
+// яка приймає множник та повертає внутрішню функцію.
+//
+// Внутрішня функція приймає число
+// та множить його на збережений множник.
+//
+// Приклад використання:
+// const double = createMultiplier(2);
+// const triple = createMultiplier(3);
 
-console.log(playlist.toggleFavorite(99)); // false
+// console.log(double(10)); // 20
+// console.log(triple(10)); // 30
 
-console.log(playlist.songs);
-// [
-//   { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
-//   { id: 2, title: "Believer", duration: 204, isFavorite: true },
-//   { id: 4, title: "In The End", duration: 216, isFavorite: false }
-// ]
+
+const  createMultiplier = (multiplier) =>{
+return (num) => num * multiplier
+};
+
+const double = createMultiplier(2);
+const triple = createMultiplier(3);
+console.log(double(10)); // 20
+console.log(triple(10)); // 30
