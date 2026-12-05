@@ -2965,8 +2965,6 @@
 //   form.reset();
 // });
 
-
-
 ///////////////////////////////////////////////////////////////////////
 // const button1 = document.querySelector("#decrease");
 // const button2 = document.querySelector("#reset");
@@ -3035,3 +3033,88 @@
 //   }
 // });
 /////////////////////////////////////////////////////////////////
+
+// const form = document.querySelector("#task-form");
+// const taskList = document.querySelector("#task-list");
+// const input = document.querySelector("#task-input");
+
+// form.addEventListener("submit", (event) => {
+//   event.preventDefault();
+
+//   const title = input.value.trim();
+//   if (title === "") {
+//     return;
+//   }
+
+//   const li = document.createElement("li");
+//   li.classList.add("task");
+//   taskList.append(li);
+//   input.value = "";
+
+//   const span = document.createElement("span");
+//   span.classList.add("task-title");
+//   span.textContent = title;
+//   li.append(span);
+
+//   const button = document.createElement("button");
+//   button.classList.add("delete-btn");
+//   button.textContent = "Delete";
+//   li.append(button);
+//   button.addEventListener("click", () => {
+//     li.remove();
+//   });
+
+//   span.addEventListener('click',()=>{
+// li.classList.toggle("completed")
+//   })
+// });
+///////////////////////////////////////////////////////////////////////
+
+// const products = [
+//   { id: 1, name: "Laptop", price: 25000 },
+//   { id: 2, name: "Mouse", price: 1500 },
+//   { id: 3, name: "Keyboard", price: 3000 },
+//   { id: 4, name: "Monitor", price: 8000 },
+// ];
+
+// const catalog = document.querySelector("#products");
+// const input = document.querySelector("input");
+// const select = document.querySelector("#sort");
+
+// const renderProducts = (items) => {
+//   catalog.innerHTML = "";
+//   const map = items
+//     .map(
+//       (product) => `<div class="product-card">
+//        <h2 class="product-name">${product.name}</h2>
+//         <p class="product-price">${product.price}₴</p> 
+//         </div>`,
+//     )
+//     .join("");
+
+//   catalog.insertAdjacentHTML("beforeend", map);
+// };
+// renderProducts(products);
+
+// const updateProducts = () => {
+//   const inputRender = input.value.toLocaleLowerCase().trim();
+//   const selectRender = select.value;
+//   let filteredProducts = products.filter((item) =>
+//     item.name.toLocaleLowerCase().includes(inputRender),
+//   );
+//   if (selectRender === "asc") {
+//     filteredProducts = filteredProducts.toSorted((a, b) => a.price - b.price);
+//   } else if (selectRender === "desc") {
+//     filteredProducts = filteredProducts.toSorted((a, b) => b.price - a.price);
+//   }
+
+//   renderProducts(filteredProducts);
+
+// };
+// input.addEventListener("input", updateProducts);
+// select.addEventListener("change", updateProducts);
+///////////////////////////////////////////////////////////
+
+
+
+

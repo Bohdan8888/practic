@@ -1,4 +1,4 @@
-body {
+/* body {
   background-color: #ffffff;
   color: #222222;
   text-align: center;
@@ -16,7 +16,18 @@ button {
   padding: 12px 24px;
   border-radius: 8px;
   cursor: pointer;
-}
+} */
+
+
+
+
+
+
+
+
+
+
+
 /* body {
   font-family: Arial, sans-serif;
   text-align: center;
@@ -59,4 +70,129 @@ button {
   padding: 30px;
   border-radius: 12px;
   width: 300px;
+} */
+
+
+
+
+
+
+
+
+
+
+/* body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  padding: 40px;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-title {
+  flex: 1;
+  cursor: pointer;
+}
+
+.completed .task-title {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+} */
+
+
+
+
+
+
+
+
+
+/* body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  padding: 40px;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+select{
+  padding: auto;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  padding: 25px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.product-name {
+  font-size: 22px;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2563eb;
 } */
