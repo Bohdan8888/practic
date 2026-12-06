@@ -3116,11 +3116,51 @@
 ///////////////////////////////////////////////////////////
 
 
-const products = [
-  { id: 1, name: "Laptop", price: 25000 },
-  { id: 2, name: "Mouse", price: 1500 },
-  { id: 3, name: "Keyboard", price: 3000 }
-];
+// const jsonProducts = `[
+//   {"id": 1, "name": "Laptop", "price": 25000},
+//   {"id": 2, "name": "Mouse", "price": 1500},
+//   {"id": 3, "name": "Keyboard", "price": 3000},
+//   {"id": 4, "name": "Monitor", "price": 8000}
+// ]`;
 
-let cart = [];
+// const products = JSON.parse(jsonProducts)
+//   .filter(item => item.price > 2000)
+//   .toSorted((a, b) => a.price - b.price);
+
+// localStorage.setItem("jsonProducts", JSON.stringify(products));
+
+// const savedProducts = localStorage.getItem("jsonProducts");
+// const jsonProduct = JSON.parse(savedProducts);
+
+// jsonProduct.push({
+//   id: 5,
+//   name: "Headphones",
+//   price: 4500
+// });
+
+// const sortedProducts = jsonProduct.toSorted(
+//   (a, b) => b.price - a.price
+// );
+
+// const totalPrice = sortedProducts.reduce(
+//   (total, item) => total + item.price, 0
+// );
+
+// const stringi = JSON.stringify(sortedProducts);
+
+// localStorage.setItem("jsonProducts", stringi);
+
+// console.log(sortedProducts);
+// console.log(totalPrice);
+
+
+
+
+
+
+
+
+
+
+
 
