@@ -1,3 +1,7 @@
+
+
+
+
 // function checkAge(age) {
 // if (age >= 18) {
 //     return "Access granted";
@@ -3152,10 +3156,74 @@
 
 // console.log(sortedProducts);
 // console.log(totalPrice);
+import "simplelightbox/dist/simple-lightbox.js";
+import "simplelightbox/dist/simple-lightbox.min.css";
+import "../css/styles.css";
 
+const images = [
+  {
+    preview: "https://picsum.photos/id/1015/400/250",
+    original: "https://picsum.photos/id/1015/1200/800",
+    description: "Mountain landscape"
+  },
+  {
+    preview: "https://picsum.photos/id/1016/400/250",
+    original: "https://picsum.photos/id/1016/1200/800",
+    description: "Beautiful nature"
+  },
+  {
+    preview: "https://picsum.photos/id/1018/400/250",
+    original: "https://picsum.photos/id/1018/1200/800",
+    description: "Mountain valley"
+  },
+  {
+    preview: "https://picsum.photos/id/1039/400/250",
+    original: "https://picsum.photos/id/1039/1200/800",
+    description: "Waterfall"
+  },
+  {
+    preview: "https://picsum.photos/id/1040/400/250",
+    original: "https://picsum.photos/id/1040/1200/800",
+    description: "Landscape"
+  },
+  {
+    preview: "https://picsum.photos/id/1043/400/250",
+    original: "https://picsum.photos/id/1043/1200/800",
+    description: "Nature photography"
+  }
+];
 
+const gallery = document.querySelector(".gallery");
 
+const markup = images
+  .map(item => `
+    <li class="gallery-item">
+      <a class="gallery-link" href="${item.original}">
+        <img
+          class="gallery-image"
+          src="${item.preview}"
+          alt="${item.description}"
+        >
+      </a>
+    </li>
+  `)
+  .join("");
 
+gallery.insertAdjacentHTML("beforeend", markup);
+
+const lightbox = new globalThis.SimpleLightbox(".gallery a", {
+  captionsData: "alt",
+  captionDelay: 250,
+  overlayOpacity: 0.9,
+  animationSpeed: 300,
+  loop: true,
+  nav: true,
+  showCounter: true,
+  enableKeyboard: true,
+  scrollZoom: true,
+  maxZoom: 5,
+  fileExt: false
+});
 
 
 

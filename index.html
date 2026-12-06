@@ -3,90 +3,114 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css">
-    <link rel="stylesheet" href="./styles.css?v=2" />
+    <title>Products and Shopping Cart</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css" />
+    <link rel="stylesheet" href="./src/css/styles.css" />
   </head>
   <body>
+    <!-- <h1>Products</h1>
+    <div id="products" class="products"></div>
 
-  <!-- <h1>Counter</h1>
-  <p id="counter">0</p>
+    <h2>Shopping cart</h2>
+    <div id="cart"></div>
 
-  <button id="decrease">Decrease</button>
-  <button id="reset">Reset</button>
-  <button id="increase">Increase</button>  -->
+    <h3>Total: <span id="total">0</span> ₴</h3>
 
-<!-- 
- <h1>Theme Switcher</h1>
+    <button id="clear-cart">Clear cart</button> -->
 
-  <p id="status">Light mode is active</p>
+    <!--
+      <h1>Counter</h1>
+      <p id="counter">0</p>
 
-  <button id="theme-btn">Dark mode</button> -->
+      <button id="decrease">Decrease</button>
+      <button id="reset">Reset</button>
+      <button id="increase">Increase</button>
+    -->
 
+    <!--
+      <h1>Theme Switcher</h1>
 
+      <p id="status">Light mode is active</p>
 
+      <button id="theme-btn">Dark mode</button>
+    -->
 
-  <!-- <h1>Welcome!</h1>
-  <button id="open-modal">Open modal</button>
+    <!--
+      <h1>Welcome!</h1>
+      <button id="open-modal">Open modal</button>
 
-  <div class="backdrop" id="backdrop">
-    <div class="modal">
-      <h2>Modal window</h2>
-      <p>This is a modal window.</p>
-      <button id="close-modal">Close modal</button>
-    </div>
-  </div> -->
+      <div class="backdrop" id="backdrop">
+        <div class="modal">
+          <h2>Modal window</h2>
+          <p>This is a modal window.</p>
+          <button id="close-modal">Close modal</button>
+        </div>
+      </div>
+    -->
 
-  <!-- <div class="container">
-    <h1>To-Do List</h1>
+    <!--
+      <div class="container">
+        <h1>To-Do List</h1>
 
-    <form id="task-form">
-      <input
-        type="text"
-        id="task-input"
-        placeholder="Enter a task..."
+        <form id="task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Enter a task..."
+          >
+          <button type="submit">Add task</button>
+        </form>
+
+        <ul id="task-list"></ul>
+      </div>
+    -->
+
+    <!--
+      <h1>Product Catalog</h1>
+
+      <div class="controls">
+        <input
+          type="text"
+          id="search"
+          placeholder="Search products..."
+        >
+
+        <select id="sort">
+          <option value="default">Default sorting</option>
+          <option value="asc">Price: Low to high</option>
+          <option value="desc">Price: High to low</option>
+        </select>
+      </div>
+
+      <div id="products" class="products"></div>
+    -->
+<!-- <ul class="gallery">
+  <li>
+    <a href="./images/mountain-large.jpg">
+      <img
+        src="./images/mountain-small.jpg"
+        alt="Beautiful mountains"
       >
-      <button type="submit">Add task</button>
-    </form>
+    </a>
+  </li>
 
-    <ul id="task-list"></ul>
-  </div> -->
+  <li>
+    <a href="./images/forest-large.jpg">
+      <img
+        src="./images/forest-small.jpg"
+        alt="Green forest"
+      >
+    </a>
+  </li>
+</ul>
+<button id="open-gallery">Open gallery</button> -->
 
-<!-- 
-  <h1>Product Catalog</h1>
+<h1>Image Gallery</h1>
 
-  <div class="controls">
-    <input
-      type="text"
-      id="search"
-      placeholder="Search products..."
-    >
-
-    <select id="sort">
-      <option value="default">Default sorting</option>
-      <option value="asc">Price: Low to high</option>
-      <option value="desc">Price: High to low</option>
-    </select>
-  </div>
-
-  <div id="products" class="products"></div> -->
-
-    <h1>Products</h1>
-  <div id="products" class="products"></div>
-
-  <h2>Shopping cart</h2>
-  <div id="cart"></div>
-
-  <h3>Total: <span id="total">0</span> ₴</h3>
-
-  <button id="clear-cart">Clear cart</button>
-
-
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css">
+  <ul class="gallery"></ul>
     <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lodash@4.18.1/lodash.min.js"></script>
-    <script type="module" src="./js/practic.js"></script>
-    <script type="module" src="./js/task-1.js"></script>
+    <script type="module" src="./src/js/practice.js"></script>
+    <script type="module" src="./src/js/main.js"></script>
   </body>
 </html>
