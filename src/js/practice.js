@@ -1,7 +1,3 @@
-
-
-
-
 // function checkAge(age) {
 // if (age >= 18) {
 //     return "Access granted";
@@ -3091,7 +3087,7 @@
 //     .map(
 //       (product) => `<div class="product-card">
 //        <h2 class="product-name">${product.name}</h2>
-//         <p class="product-price">${product.price}₴</p> 
+//         <p class="product-price">${product.price}₴</p>
 //         </div>`,
 //     )
 //     .join("");
@@ -3118,7 +3114,6 @@
 // input.addEventListener("input", updateProducts);
 // select.addEventListener("change", updateProducts);
 ///////////////////////////////////////////////////////////
-
 
 // const jsonProducts = `[
 //   {"id": 1, "name": "Laptop", "price": 25000},
@@ -3156,61 +3151,181 @@
 
 // console.log(sortedProducts);
 // console.log(totalPrice);
+
+// import "simplelightbox/dist/simple-lightbox.js";
+// import "simplelightbox/dist/simple-lightbox.min.css";
+// import "../css/styles.css";
+
+// const images = [
+//   {
+//     preview: "https://picsum.photos/id/1015/400/250",
+//     original: "https://picsum.photos/id/1015/1200/800",
+//     description: "Mountain landscape"
+//   },
+//   {
+//     preview: "https://picsum.photos/id/1016/400/250",
+//     original: "https://picsum.photos/id/1016/1200/800",
+//     description: "Beautiful nature"
+//   },
+//   {
+//     preview: "https://picsum.photos/id/1018/400/250",
+//     original: "https://picsum.photos/id/1018/1200/800",
+//     description: "Mountain valley"
+//   },
+//   {
+//     preview: "https://picsum.photos/id/1039/400/250",
+//     original: "https://picsum.photos/id/1039/1200/800",
+//     description: "Waterfall"
+//   },
+//   {
+//     preview: "https://picsum.photos/id/1040/400/250",
+//     original: "https://picsum.photos/id/1040/1200/800",
+//     description: "Landscape"
+//   },
+//   {
+//     preview: "https://picsum.photos/id/1043/400/250",
+//     original: "https://picsum.photos/id/1043/1200/800",
+//     description: "Nature photography"
+//   }
+// ];
+
+// const gallery = document.querySelector(".gallery");
+
+// const markup = images
+//   .map(item => `
+//     <li class="gallery-item">
+//       <a class="gallery-link" href="${item.original}">
+//         <img
+//           class="gallery-image"
+//           src="${item.preview}"
+//           alt="${item.description}"
+//         >
+//       </a>
+//     </li>
+//   `)
+//   .join("");
+
+// gallery.insertAdjacentHTML("beforeend", markup);
+
+// const lightbox = new globalThis.SimpleLightbox(".gallery a", {
+//   captionsData: "alt",
+//   captionDelay: 250,
+//   overlayOpacity: 0.9,
+//   animationSpeed: 300,
+//   loop: true,
+//   nav: true,
+//   showCounter: true,
+//   enableKeyboard: true,
+//   scrollZoom: true,
+//   maxZoom: 5,
+//   fileExt: false
+// });
+
+
+
+
+
 import "simplelightbox/dist/simple-lightbox.js";
 import "simplelightbox/dist/simple-lightbox.min.css";
 import "../css/styles.css";
-
 const images = [
   {
+    id: 1,
     preview: "https://picsum.photos/id/1015/400/250",
     original: "https://picsum.photos/id/1015/1200/800",
-    description: "Mountain landscape"
+    description: "Mountain river",
   },
   {
-    preview: "https://picsum.photos/id/1016/400/250",
-    original: "https://picsum.photos/id/1016/1200/800",
-    description: "Beautiful nature"
-  },
-  {
+    id: 2,
     preview: "https://picsum.photos/id/1018/400/250",
     original: "https://picsum.photos/id/1018/1200/800",
-    description: "Mountain valley"
+    description: "Mountain landscape",
   },
   {
+    id: 3,
     preview: "https://picsum.photos/id/1039/400/250",
     original: "https://picsum.photos/id/1039/1200/800",
-    description: "Waterfall"
+    description: "Waterfall",
   },
   {
+    id: 4,
     preview: "https://picsum.photos/id/1040/400/250",
     original: "https://picsum.photos/id/1040/1200/800",
-    description: "Landscape"
+    description: "Beautiful nature",
   },
   {
+    id: 5,
+    preview: "https://picsum.photos/id/1011/400/250",
+    original: "https://picsum.photos/id/1011/1200/800",
+    description: "River adventure",
+  },
+  {
+    id: 6,
+    preview: "https://picsum.photos/id/1016/400/250",
+    original: "https://picsum.photos/id/1016/1200/800",
+    description: "Mountain valley",
+  },
+  {
+    id: 7,
+    preview: "https://picsum.photos/id/1020/400/250",
+    original: "https://picsum.photos/id/1020/1200/800",
+    description: "Wild nature",
+  },
+  {
+    id: 8,
+    preview: "https://picsum.photos/id/1024/400/250",
+    original: "https://picsum.photos/id/1024/1200/800",
+    description: "Wild bird",
+  },
+  {
+    id: 9,
+    preview: "https://picsum.photos/id/1025/400/250",
+    original: "https://picsum.photos/id/1025/1200/800",
+    description: "Beautiful dog",
+  },
+  {
+    id: 10,
+    preview: "https://picsum.photos/id/1035/400/250",
+    original: "https://picsum.photos/id/1035/1200/800",
+    description: "Nature landscape",
+  },
+  {
+    id: 11,
     preview: "https://picsum.photos/id/1043/400/250",
     original: "https://picsum.photos/id/1043/1200/800",
-    description: "Nature photography"
-  }
+    description: "Outdoor adventure",
+  },
+  {
+    id: 12,
+    preview: "https://picsum.photos/id/1050/400/250",
+    original: "https://picsum.photos/id/1050/1200/800",
+    description: "Ocean landscape",
+  },
 ];
 
 const gallery = document.querySelector(".gallery");
+const input = document.querySelector(".search-input");
+const span = document.querySelector(".span");
+ let favorite = JSON.parse(localStorage.getItem("favorite")) || [];
 
-const markup = images
-  .map(item => `
-    <li class="gallery-item">
-      <a class="gallery-link" href="${item.original}">
-        <img
-          class="gallery-image"
-          src="${item.preview}"
-          alt="${item.description}"
-        >
+
+ 
+const renderGallery = (items) => {
+  gallery.innerHTML = "";
+  const image = items
+    .map(
+      (item) =>
+        `<li class="gallery-item"><a class="gallery-link" href="${item.original}">
+      <img src="${item.preview}" alt="${item.description}"/>
       </a>
-    </li>
-  `)
-  .join("");
-
-gallery.insertAdjacentHTML("beforeend", markup);
-
+      <p>${item.description}</p>
+      <button class="add" data-id="${item.id}" type ="button">${favorite.some((photo) => photo.id === item.id) ? "Remove from favorites" : "Add to favorites"}</button>
+      </li>`,
+    )
+    .join("");
+  gallery.insertAdjacentHTML("beforeend", image);
+};
+renderGallery(images);
 const lightbox = new globalThis.SimpleLightbox(".gallery a", {
   captionsData: "alt",
   captionDelay: 250,
@@ -3222,13 +3337,33 @@ const lightbox = new globalThis.SimpleLightbox(".gallery a", {
   enableKeyboard: true,
   scrollZoom: true,
   maxZoom: 5,
-  fileExt: false
+  fileExt: false,
+});
+input.addEventListener("input", () => {
+  const valueInput = input.value.toLocaleLowerCase().trim();
+  const filteredImages = images.filter((item) =>
+    item.description.toLocaleLowerCase().includes(valueInput),
+  );
+
+  renderGallery(filteredImages);
+  lightbox.refresh();
+  filteredImages.length === 0
+    ? (span.textContent = "No images found")
+    : (span.textContent = "");
 });
 
+gallery.addEventListener("click", (event) => {
+  if (!event.target.classList.contains("add")) return;
+  const idFavorite = Number(event.target.dataset.id);
+  const filterImage = images.find((item) => item.id === idFavorite);
 
-
-
-
-
-
-
+  if (favorite.some((item) => item.id === filterImage.id)) {
+    favorite = favorite.filter((item) => item.id !== filterImage.id);
+    event.target.textContent = "Add to favorites";
+  } else {
+    favorite.push(filterImage);
+    event.target.textContent = "Remove from favorites";
+  }
+localStorage.setItem("favorite", JSON.stringify(favorite))
+  console.log(favorite);
+});
