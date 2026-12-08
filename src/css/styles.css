@@ -323,4 +323,8 @@ h1 {
     grid-template-columns: 1fr;
   }
 }
+.active {
+  background-color: #2563eb;
+  color: white;
+}
 

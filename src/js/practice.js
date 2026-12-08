@@ -3392,12 +3392,12 @@ let activeTab = "all";
 
 showAll.addEventListener("click", () => {
   activeTab = "all";
-
+  updateActiveTab();
   updateGallery();
 });
 showFavorite.addEventListener("click", () => {
   activeTab = "favorite";
-
+  updateActiveTab();
   updateGallery();
 });
 reset.addEventListener("click", () => {
@@ -3412,3 +3412,12 @@ clearFavorite.addEventListener("click", () => {
   counter();
   updateGallery();
 });
+const updateActiveTab = () => {
+  if (activeTab === "all") {
+    showAll.classList.add("active");
+    showFavorite.classList.remove("active")
+  } else {
+    showFavorite.classList.add("active");
+    showAll.classList.remove("active");
+  }
+};
