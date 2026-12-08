@@ -139,7 +139,17 @@
   class="search-input"
   placeholder="Search images..."
 >
-
+<select class="sort">
+  <option value="default">Default</option>
+  <option value="asc">Name: A-Z</option>
+  <option value="desc">Name: Z-A</option>
+</select>
+<button type="button" class="show-all">All images</button>
+<button type="button" class="show-favorite">Favorites</button>
+<button type="button" class="reset">Reset filters</button>
+<button type="button" class="clear-favorites">
+  Clear favorites
+</button>
 <ul class="gallery"></ul>
 
 <span class="span"></span>

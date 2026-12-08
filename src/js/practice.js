@@ -3221,10 +3221,6 @@
 //   fileExt: false
 // });
 
-
-
-
-
 import "simplelightbox/dist/simple-lightbox.js";
 import "simplelightbox/dist/simple-lightbox.min.css";
 import "../css/styles.css";
@@ -3306,10 +3302,13 @@ const images = [
 const gallery = document.querySelector(".gallery");
 const input = document.querySelector(".search-input");
 const span = document.querySelector(".span");
- let favorite = JSON.parse(localStorage.getItem("favorite")) || [];
+const showAll = document.querySelector(".show-all");
+const showFavorite = document.querySelector(".show-favorite");
+const select = document.querySelector(".sort");
+const reset = document.querySelector(".reset");
+const clearFavorite = document.querySelector(".clear-favorites");
+let favorite = JSON.parse(localStorage.getItem("favorite")) || [];
 
-
- 
 const renderGallery = (items) => {
   gallery.innerHTML = "";
   const image = items
@@ -3326,6 +3325,34 @@ const renderGallery = (items) => {
   gallery.insertAdjacentHTML("beforeend", image);
 };
 renderGallery(images);
+
+const updateGallery = () => {
+  const valueInput = input.value.toLocaleLowerCase().trim();
+  const selectRender = select.value;
+  const currentImages = activeTab === "all" ? images : favorite;
+  let filteredImages = currentImages.filter((item) =>
+    item.description.toLocaleLowerCase().includes(valueInput),
+  );
+  if (selectRender === "asc") {
+    filteredImages = filteredImages.toSorted((a, b) =>
+      a.description.localeCompare(b.description),
+    );
+  } else if (selectRender === "desc") {
+    filteredImages = filteredImages.toSorted((a, b) =>
+      b.description.localeCompare(a.description),
+    );
+  }
+
+  renderGallery(filteredImages);
+  lightbox.refresh();
+  filteredImages.length === 0
+    ? (span.textContent = "No images found")
+    : (span.textContent = "");
+};
+
+select.addEventListener("change", updateGallery);
+input.addEventListener("input", updateGallery);
+
 const lightbox = new globalThis.SimpleLightbox(".gallery a", {
   captionsData: "alt",
   captionDelay: 250,
@@ -3338,18 +3365,6 @@ const lightbox = new globalThis.SimpleLightbox(".gallery a", {
   scrollZoom: true,
   maxZoom: 5,
   fileExt: false,
-});
-input.addEventListener("input", () => {
-  const valueInput = input.value.toLocaleLowerCase().trim();
-  const filteredImages = images.filter((item) =>
-    item.description.toLocaleLowerCase().includes(valueInput),
-  );
-
-  renderGallery(filteredImages);
-  lightbox.refresh();
-  filteredImages.length === 0
-    ? (span.textContent = "No images found")
-    : (span.textContent = "");
 });
 
 gallery.addEventListener("click", (event) => {
@@ -3364,6 +3379,36 @@ gallery.addEventListener("click", (event) => {
     favorite.push(filterImage);
     event.target.textContent = "Remove from favorites";
   }
-localStorage.setItem("favorite", JSON.stringify(favorite))
-  console.log(favorite);
+  localStorage.setItem("favorite", JSON.stringify(favorite));
+  counter();
+  updateGallery();
+});
+const counter = () => {
+  showAll.textContent = `All images (${images.length})`;
+  showFavorite.textContent = `Favorite images (${favorite.length})`;
+};
+counter();
+let activeTab = "all";
+
+showAll.addEventListener("click", () => {
+  activeTab = "all";
+
+  updateGallery();
+});
+showFavorite.addEventListener("click", () => {
+  activeTab = "favorite";
+
+  updateGallery();
+});
+reset.addEventListener("click", () => {
+  input.value = "";
+  select.value = "default";
+  activeTab = "all";
+  updateGallery();
+});
+clearFavorite.addEventListener("click", () => {
+  favorite = [];
+  localStorage.removeItem("favorite");
+  counter();
+  updateGallery();
 });
