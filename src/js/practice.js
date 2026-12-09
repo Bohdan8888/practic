@@ -5,6 +5,10 @@
 //     return "Access denied";
 // };
 
+
+
+
+
 // const { use } = require("react");
 
 // };
@@ -3423,35 +3427,89 @@
 // };
 ///////////////////////////////////////////////////////////////////////////////////
 
-const formState = {
-  email: "",
-  message: "",
-};
-const form = document.querySelector(".feedback-form");
+// const formState = {
+//   email: "",
+//   message: "",
+// };
+// const form = document.querySelector(".feedback-form");
 
-const local = localStorage.getItem("feedback-form-state");
-const parse = JSON.parse(local);
-if (parse) {
-  formState.email = parse.email ?? "";
-  formState.message = parse.message ?? "";
-  form.elements.email.value = formState.email;
-  form.elements.message.value = formState.message;
-}
+// const local = localStorage.getItem("feedback-form-state");
+// const parse = JSON.parse(local);
+// if (parse) {
+//   formState.email = parse.email ?? "";
+//   formState.message = parse.message ?? "";
+//   form.elements.email.value = formState.email;
+//   form.elements.message.value = formState.message;
+// }
 
-form.addEventListener("input", (event) => {
-  const name = event.target.name;
-  const value = event.target.value.trim();
-  formState[name] = value;
-  localStorage.setItem("feedback-form-state", JSON.stringify(formState));
-});
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (formState.email === "" || formState.message === "") {
-    alert("Fill please all fields");
-    return;
-  }
-  localStorage.removeItem("feedback-form-state");
-  formState.email = "";
-  formState.message = "";
-  form.reset();
-});
+// form.addEventListener("input", (event) => {
+//   const name = event.target.name;
+//   const value = event.target.value.trim();
+//   formState[name] = value;
+//   localStorage.setItem("feedback-form-state", JSON.stringify(formState));
+// });
+// form.addEventListener("submit", (event) => {
+//   event.preventDefault();
+//   if (formState.email === "" || formState.message === "") {
+//     alert("Fill please all fields");
+//     return;
+//   }
+//   localStorage.removeItem("feedback-form-state");
+//   formState.email = "";
+//   formState.message = "";
+//   form.reset();
+// });
+
+// const profileState = {
+//   username: "",
+//   email: "",
+//   country: "",
+//   bio: "",
+// };
+// const form = document.querySelector(".profile-form");
+// const localSave = localStorage.getItem("user-profile");
+// const statusP = document.querySelector(".status");
+// const buttonReset = document.querySelector(".reset")
+// const jsonParse = JSON.parse(localSave);
+// if (jsonParse) {
+//   Object.keys(profileState).forEach((key) => {
+//     profileState[key] = jsonParse[key] ?? "";
+//     form.elements[key].value = profileState[key];
+//   });
+// }
+// form.addEventListener("input", (event) => {
+//   const name = event.target.name;
+//   const value = event.target.value.trim();
+//   profileState[name] = value;
+//   localStorage.setItem("user-profile", JSON.stringify(profileState));
+// });
+// form.addEventListener("submit", (event) => {
+//   event.preventDefault();
+//   if (
+//     profileState.username === "" ||
+//     profileState.email === "" ||
+//     profileState.country === ""
+//   ) {
+//     statusP.textContent = "Fill please all required fields";
+
+//   }else{
+//     statusP.textContent = "Profile saved successfully"
+//   }
+
+// });
+// const resetForm = ()=>{
+
+//     Object.keys(profileState).forEach((key)=>{
+//       profileState[key] = ""
+//       form.elements[key].value = ""
+
+//     })
+//   localStorage.removeItem("user-profile");
+//       statusP.textContent = ""
+// }
+// buttonReset.addEventListener('click', resetForm)
+
+
+
+
+
