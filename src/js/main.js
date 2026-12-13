@@ -1930,3 +1930,10 @@
 // const triple = createMultiplier(3);
 // console.log(double(10)); // 20
 // console.log(triple(10)); // 30
+export const PREP_TIME = {
+  "Еспресо": 1000,
+  "Капучино": 2000,
+  "Лате": 3000,
+  "Флет-вайт": 4000,
+  "Раф": 5000,
+};

@@ -9,6 +9,8 @@
 
 
 
+
+
 // const { use } = require("react");
 
 // };
@@ -3508,6 +3510,10 @@
 //       statusP.textContent = ""
 // }
 // buttonReset.addEventListener('click', resetForm)
+import{PREP_TIME} from"./main.js"
+const form = document.querySelector(".form");
+const list = document.querySelector(".order-log")
+
 
 
 
