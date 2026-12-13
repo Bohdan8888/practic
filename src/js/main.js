@@ -1930,10 +1930,32 @@
 // const triple = createMultiplier(3);
 // console.log(double(10)); // 20
 // console.log(triple(10)); // 30
-export const PREP_TIME = {
-  "Еспресо": 1000,
-  "Капучино": 2000,
-  "Лате": 3000,
-  "Флет-вайт": 4000,
-  "Раф": 5000,
-};
+import{PREP_TIME} from"./main.js"
+const form = document.querySelector(".form");
+const list = document.querySelector(".order-log")
+
+const makeOrder = (delay, shouldResolve) =>{
+const promis =  new Promise((resolve, reject) => {
+    setTimeout(()=>{
+           if (shouldResolve) {
+            resolve(delay)
+           } else {
+            reject(delay)
+           }
+              
+        },delay)
+        
+    })
+    promis
+    .then(value =>{
+        console.log(value);
+        return value
+    })
+    .catch(error=>{
+        console.log(error);
+        return error
+    })
+   return promis
+}
+
+makeOrder(promis)
