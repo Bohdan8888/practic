@@ -3510,7 +3510,35 @@
 //       statusP.textContent = ""
 // }
 // buttonReset.addEventListener('click', resetForm)
+import{PREP_TIME} from"./main.js"
+const form = document.querySelector(".form");
+const list = document.querySelector(".order-log")
 
+const makeOrder = (delay, shouldResolve) =>{
+const promis =  new Promise((resolve, reject) => {
+    setTimeout(()=>{
+           if (shouldResolve) {
+            resolve(delay)
+           } else {
+            reject(delay)
+           }
+              
+        },delay)
+        
+    })
+    promis
+    .then(value =>{
+        console.log(value);
+        return value
+    })
+    .catch(error=>{
+        console.log(error);
+        return error
+    })
+   return promis
+}
+
+makeOrder(promis)
 
 
 
