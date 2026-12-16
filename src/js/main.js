@@ -1096,7 +1096,6 @@
 // console.log(student.getMaxGrade());
 // console.log(student.isExcellent());
 
-
 // const bankAccount = {
 //   owner: "Alex",
 //   balance: 5000,
@@ -1169,7 +1168,6 @@
 // console.log(bankAccount.withdraw(100)); // true
 // console.log(bankAccount.balance); // 3900
 
-
 // const hotelRoom = {
 //   roomNumber: 205,
 //   pricePerNight: 1500,
@@ -1181,11 +1179,10 @@
 
 // // canBook(guests, nights){
 // //   return !this.isBooked && guests > 0 && guests <= this.maxGuests && nights > 0
-  
 
 // // },
 // // book(name, guests, nights){
-  
+
 // // if (!this.canBook( guests, nights)) {
 // //   return false
 // // }
@@ -1197,7 +1194,7 @@
 // // },
 // // getTotalPrice(){
 // // if (!this.isBooked) {
-// // return 0 
+// // return 0
 // // }
 // //   return this.pricePerNight * this.nights
 
@@ -1214,10 +1211,7 @@
 // // this.nights = 0;
 // // }
 
-
-
 // // };
-
 
 // // console.log(hotelRoom.book("Alex", 4, 3)); // false
 // // console.log(hotelRoom.book("Alex", 2, 3)); // true
@@ -1239,7 +1233,6 @@
 // // console.log(hotelRoom.guests); // 0
 // // console.log(hotelRoom.nights); // 0
 // // console.log(hotelRoom.getTotalPrice()); // 0
-
 
 // // const subscription = {
 // //   username: "Alex",
@@ -1269,7 +1262,7 @@
 // // if (this.canSubscribe(plan)) {
 // // this.balance -= this.plans[plan];
 // //   this.plan = plan;
-// // this.isActive = true; 
+// // this.isActive = true;
 // // this.daysLeft = 30;
 // // return true
 // // }else{
@@ -1331,7 +1324,7 @@
 // //     }else{
 // //         return false
 // //     }
-    
+
 // // },
 // // removeProduct(productId){
 // //  const index = this.products.findIndex((item)=> item.id === productId);
@@ -1347,7 +1340,6 @@
 // // return totalPrice
 // // },
 // // };
-
 
 // // console.log(wishlist.getTotalPrice());
 // // // 29500
@@ -1385,7 +1377,6 @@
 // // console.log(wishlist.getTotalPrice());
 // // // 12500
 
-
 // // const phoneBook = {
 // //   contacts: [
 // //     { id: 1, name: "Alex", phone: "0501234567" },
@@ -1407,7 +1398,7 @@
 // // const filterContact = this.contacts.filter((item)=> item.id !== contactId)
 // // if (filterContact.length !== this.contacts.length) {
 // //     this.contacts = filterContact
-// //     return true 
+// //     return true
 // // } else {
 // //     return false
 // // }
@@ -1455,7 +1446,6 @@
 // // //   { id: 3, name: "John", phone: "0931234567" },
 // // //   { id: 4, name: "Max", phone: "0991234567" }
 // // // ]
-
 
 // // const userManager = {
 // //   users: [
@@ -1525,8 +1515,6 @@
 // // //   { id: 2, name: "David", isBlocked: true },
 // // //   { id: 4, name: "Max", isBlocked: false }
 // // // ]
-
-
 
 // // const warehouse = {
 // //   products: [
@@ -1601,7 +1589,6 @@
 // // //   { id: 4, name: "Mouse", quantity: 20 }
 // // // ]
 
-
 // // const playlist = {
 // //   songs: [
 // //     { id: 1, title: "Blinding Lights", duration: 200, isFavorite: false },
@@ -1623,7 +1610,7 @@
 // // const filterMusic = this.songs.filter((item)=> item.id !== songId)
 // // if (this.songs.length !== filterMusic.length) {
 // //   this.songs = filterMusic
-// //   return true 
+// //   return true
 // // } else {
 // //   return false
 // // }
@@ -1687,7 +1674,7 @@
 
 // // const numbers = [1, 2, 3, 4, 5];
 // // const result = (numbers)=> {
-  
+
 // // return numbers
 // // .map((item)=> {
 // //   return item * item
@@ -1708,9 +1695,7 @@
 // ];
 // const resultArr = data =>  data.flatMap((item)=> item.values)
 
-
 // console.log(resultArr(data));
-
 
 // /*Task-3*/
 // // Дано масив об'єктів.
@@ -1725,7 +1710,6 @@
 
 // const somePiple = (people) => people.some((item) => item.age < 20)
 // console.log(somePiple(people));
-
 
 // /*Task-4*/
 // // Дано масив чисел [2, 4, 6, 8, 10].
@@ -1761,7 +1745,6 @@
 // const fruit = (stringArray) => stringArray.toSorted((a, b)=> a.localeCompare(b))
 // console.log(fruit(stringArray));
 
-
 // /*Task-8*/
 // //  Відсортуйте масив об'єктів за віком у порядку зростання.
 // // Очікуваний результат: [{name: "Bob", age: 19}, {name: "John", age: 27}, {name: "Jane", age: 31}].
@@ -1791,7 +1774,6 @@
 // const userAge = (user) => user.filter((item)=> item.age >= 20);
 // console.log(userAge(user));
 
-
 // /*Task-10*/
 // // Дано масив чисел [1, 2, 3, 4, 5].
 // // Застосуйте метод для обчислення суми елементів масиву.
@@ -1817,7 +1799,6 @@
 // // console.log(`Привіт ${name}`);
 // // }
 // // letMeSeeYourName(greet)
-
 
 // /*Task-12*/
 // //Дано масив чисел:
@@ -1853,7 +1834,6 @@
 //   return result;
 //  };
 //  console.log(fruitReplace(fruits));
- 
 
 //  /*Task-14*/
 // //Згладження вкладеного масиву
@@ -1871,7 +1851,6 @@
 //   },[])
 // }
 // console.log(roadArray(nestedArray));
-
 
 /*Task-15*/
 // Створи функцію savePassword(password), яка приймає пароль
@@ -1906,8 +1885,6 @@
 // console.log(checkPassword("qwerty")); // true
 // console.log(checkPassword("12345"));  // false
 
-
-
 // Створи функцію createMultiplier(multiplier),
 // яка приймає множник та повертає внутрішню функцію.
 //
@@ -1921,7 +1898,6 @@
 // console.log(double(10)); // 20
 // console.log(triple(10)); // 30
 
-
 // const  createMultiplier = (multiplier) =>{
 // return (num) => num * multiplier
 // };
@@ -1930,32 +1906,94 @@
 // const triple = createMultiplier(3);
 // console.log(double(10)); // 20
 // console.log(triple(10)); // 30
-import{PREP_TIME} from"./main.js"
-const form = document.querySelector(".form");
-const list = document.querySelector(".order-log")
 
-const makeOrder = (delay, shouldResolve) =>{
-const promis =  new Promise((resolve, reject) => {
-    setTimeout(()=>{
-           if (shouldResolve) {
-            resolve(delay)
-           } else {
-            reject(delay)
-           }
-              
-        },delay)
-        
+const form = document.querySelector(".registration-form");
+const errorsmes = document.querySelector(".username-error");
+const errorPassword = document.querySelector(".password-error");
+const errorConfirm = document.querySelector(".confirm-error");
+const errorAgreement = document.querySelector(".agreement-error");
+const errorEmail = document.querySelector(".email-error");
+const styleErrorName = document.querySelector("#username");
+const styleErrorEmail = document.querySelector("#email");
+const styleErrorPassword = document.querySelector("#password");
+const styleErrorConfirm = document.querySelector("#confirm-password");
+const styleErrorAgreement = document.querySelector("#checkbox");
+
+const users = [];
+
+const formSubmit = (event) => {
+  event.preventDefault();
+  const data = Object.fromEntries(new FormData(form));
+  data.username = data.username.trim();
+  data.email = data.email.toLocaleLowerCase().trim();
+  data.agreement = Boolean(data.agreement);
+  const errorsMessage = validateUser(data);
+  renderFieldError(errorsmes, errorsMessage.username, styleErrorName);
+  renderFieldError(errorPassword, errorsMessage.password, styleErrorPassword);
+  renderFieldError(
+    errorConfirm,
+    errorsMessage.confirmPassword,
+    styleErrorConfirm,
+  );
+  renderFieldError(
+    errorAgreement,
+    errorsMessage.agreement,
+    styleErrorAgreement,
+  );
+  renderFieldError(errorEmail, errorsMessage.email, styleErrorEmail);
+
+ if (Object.keys(errorsMessage).length === 0) {
+    users.push({
+        username: data.username,
+    email: data.email 
     })
-    promis
-    .then(value =>{
-        console.log(value);
-        return value
-    })
-    .catch(error=>{
-        console.log(error);
-        return error
-    })
-   return promis
 }
+  console.log(users);
+  
+};
+form.addEventListener("submit", formSubmit);
 
-makeOrder(promis)
+const validateUser = (obj) => {
+  const errors = {};
+
+  if (obj.username.length <= 1) {
+    errors.username = "Ім’я має містити щонайменше 2 символи!";
+  }
+  if (obj.password.length < 8) {
+    errors.password = "Пароль має містити щонайменше 8 символів!";
+  }
+
+  if (obj.password !== obj.confirmPassword || obj.confirmPassword === "") {
+    errors.confirmPassword = "Паролі мають збігатися!";
+  }
+  if (obj.agreement === false) {
+    errors.agreement = "Необхідно погодитися з умовами реєстрації!";
+  }
+  if (!validateEmail(obj.email)) {
+    errors.email = "Введіть коректну електронну адресу!";
+  }
+
+  return errors;
+};
+
+const validateEmail = (email) => {
+  const splitEmail = email.split("@");
+  if (splitEmail.length !== 2 || splitEmail[0] === "" || splitEmail[1] === "")
+    return false;
+
+  const splitPoint = splitEmail[1].split(".");
+  if (splitPoint.length < 2 || splitPoint.includes("")) return false;
+
+  if (email.includes(" ")) return false;
+  return true;
+};
+
+const renderFieldError = (domElement, textErrors, styleError) => {
+  if (!textErrors) {
+    domElement.textContent = "";
+    styleError.classList.remove("is-invalid");
+  } else {
+    domElement.textContent = textErrors;
+    styleError.classList.add("is-invalid");
+  }
+};

@@ -8,7 +8,81 @@
     <link rel="stylesheet" href="./src/css/styles.css" />
   </head>
   <body>
-  
+  <main class="container">
+  <section class="registration">
+    <h1>Create an account.</h1>
+    <p class="description">Enter your details to get started.</p>
+
+    <form class="registration-form" method="post" novalidate>
+      <div class="field">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter username"
+        />
+        <span class="error username-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="name@example.com"
+        />
+        <span class="error email-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Minimum 8 characters"
+        />
+        <span class="error password-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="confirm-password">Confirm password</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirmPassword"
+          placeholder="Repeat password"
+        />
+        <span class="error confirm-error"></span>
+      </div>
+
+      <div class="field">
+        <label class="agreement">
+          <input type="checkbox" name="agreement" id="checkbox" />
+          I agree to the terms and conditions
+        </label>
+        <span class="error agreement-error"></span>
+      </div>
+
+      <button type="submit">Create account</button>
+
+      <p class="success-message"></p>
+    </form>
+  </section>
+
+  <section class="users">
+    <div class="users-header">
+      <h2>Registered users</h2>
+      <span class="users-count">0</span>
+    </div>
+
+    <ul class="users-list"></ul>
+
+    <p class="empty-message">No registered users yet.</p>
+  </section>
+</main>
   
   
   
@@ -207,34 +281,7 @@
 </form>
 
 <p class="status"></p> -->
-<form class="form">
-  <label>
-    Напій
-    <select name="drink">
-      <option value="Еспресо">Еспресо · 1000 ms</option>
-      <option value="Капучино" selected>Капучино · 2000 ms</option>
-      <option value="Лате">Лате · 3000 ms</option>
-      <option value="Флет-вайт">Флет-вайт · 4000 ms</option>
-      <option value="Раф">Раф · 5000 ms</option>
-    </select>
-  </label>
 
-  <fieldset>
-    <legend>Рішення бариста</legend>
-    <label>
-      <input type="radio" name="state" value="fulfilled" checked required />
-      Прийняти
-    </label>
-    <label>
-      <input type="radio" name="state" value="rejected" required />
-      Відхилити
-    </label>
-  </fieldset>
-
-  <button type="submit">Оформити замовлення</button>
-</form>
-
-<ul class="order-log"></ul>
 
 
     <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
