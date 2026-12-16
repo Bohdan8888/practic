@@ -207,35 +207,61 @@
 </form>
 
 <p class="status"></p> -->
-<form class="form">
-  <label>
-    Напій
-    <select name="drink">
-      <option value="Еспресо">Еспресо · 1000 ms</option>
-      <option value="Капучино" selected>Капучино · 2000 ms</option>
-      <option value="Лате">Лате · 3000 ms</option>
-      <option value="Флет-вайт">Флет-вайт · 4000 ms</option>
-      <option value="Раф">Раф · 5000 ms</option>
-    </select>
-  </label>
+<main class="calculator">
+  <h1 class="title">Order Calculator</h1>
+  <p class="subtitle">Calculate your order cost</p>
 
-  <fieldset>
-    <legend>Рішення бариста</legend>
-    <label>
-      <input type="radio" name="state" value="fulfilled" checked required />
-      Прийняти
+  <form class="order-form">
+    <label class="field">
+      Product
+      <select name="product">
+        <option value="laptop">Laptop</option>
+        <option value="phone">Phone</option>
+        <option value="monitor">Monitor</option>
+      </select>
     </label>
-    <label>
-      <input type="radio" name="state" value="rejected" required />
-      Відхилити
+
+    <label class="field">
+      Quantity
+      <input type="number" name="quantity" min="1" value="1" />
     </label>
-  </fieldset>
 
-  <button type="submit">Оформити замовлення</button>
-</form>
+    <label class="field">
+      Discount (%)
+      <input
+        type="number"
+        name="discount"
+        min="0"
+        max="100"
+        value="0"
+      />
+    </label>
+  </form>
 
-<ul class="order-log"></ul>
+  <div class="summary">
+    <h2>Order summary</h2>
 
+    <div class="summary-row">
+      <span>Price per unit</span>
+      <span class="unit-price">0 грн</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <span class="subtotal">0 грн</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Discount</span>
+      <span class="discount-amount">0 грн</span>
+    </div>
+
+    <div class="summary-row total">
+      <span>Total</span>
+      <span class="total-price">0 грн</span>
+    </div>
+  </div>
+</main>
 
     <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lodash@4.18.1/lodash.min.js"></script>
