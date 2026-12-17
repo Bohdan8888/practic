@@ -1913,13 +1913,32 @@ const errorPassword = document.querySelector(".password-error");
 const errorConfirm = document.querySelector(".confirm-error");
 const errorAgreement = document.querySelector(".agreement-error");
 const errorEmail = document.querySelector(".email-error");
+
 const styleErrorName = document.querySelector("#username");
 const styleErrorEmail = document.querySelector("#email");
 const styleErrorPassword = document.querySelector("#password");
 const styleErrorConfirm = document.querySelector("#confirm-password");
 const styleErrorAgreement = document.querySelector("#checkbox");
 
-const users = [];
+const userList = document.querySelector(".users-list");
+
+const usersCount = document.querySelector(".users-count");
+const emptyMessage = document.querySelector(".empty-message");
+
+const successMessage = document.querySelector(".success-message")
+const STORAGE_KEY = "registered-users";
+
+const setUser = (arr) =>{
+localStorage.setItem(STORAGE_KEY, JSON.stringify(arr))
+}
+
+const getUser = () =>{
+const getValue = localStorage.getItem(STORAGE_KEY) ?? "[]"
+const json =  JSON.parse(getValue)
+return json
+}
+
+const users = getUser();
 
 const formSubmit = (event) => {
   event.preventDefault();
@@ -1947,7 +1966,16 @@ const formSubmit = (event) => {
         username: data.username,
     email: data.email 
     })
+    renderNewUsers(users)
+    updateUsersCount(users)
+    successMessage.textContent = "Користувача успішно зареєстровано!"
+  event.currentTarget.reset();
+  setUser(users)
+ 
+}else{
+  successMessage.textContent = ""
 }
+
   console.log(users);
   
 };
@@ -1972,7 +2000,10 @@ const validateUser = (obj) => {
   if (!validateEmail(obj.email)) {
     errors.email = "Введіть коректну електронну адресу!";
   }
-
+  if (users.some((item)=> item.email === obj.email)) {
+    errors.email = "Користувач із такою електронною адресою вже зареєстрований!"
+  }
+ 
   return errors;
 };
 
@@ -1985,6 +2016,7 @@ const validateEmail = (email) => {
   if (splitPoint.length < 2 || splitPoint.includes("")) return false;
 
   if (email.includes(" ")) return false;
+
   return true;
 };
 
@@ -1997,3 +2029,33 @@ const renderFieldError = (domElement, textErrors, styleError) => {
     styleError.classList.add("is-invalid");
   }
 };
+
+
+const renderNewUsers = () =>{
+  const newUsers = users.map((item)=>`
+  <li class="user-item">
+  <div class="user-avatar">${item.username.slice(0,1)}</div>
+  <div class="user-info">
+    <span class="user-name">${item.username}</span>
+    <span class="user-email">${item.email}</span>
+  </div>
+</li>
+  `).join("")
+  userList.innerHTML = newUsers;
+  return newUsers
+}
+
+const updateUsersCount = (arr) => {
+if (arr.length === 0) {
+
+  emptyMessage.textContent = "No registered users yet"
+} else {
+  emptyMessage.textContent = ""
+}
+usersCount.textContent = arr.length
+
+}
+renderNewUsers()
+updateUsersCount(users)
+
+
