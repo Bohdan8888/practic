@@ -1,0 +1,132 @@
+.settings-form {
+  max-width: 680px;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid #e0e4dc;
+}
+
+.setting-item h3,
+.danger-zone h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.setting-item p,
+.danger-zone p {
+  margin: 0;
+  font-size: 13px;
+  color: #858981;
+  line-height: 1.5;
+}
+
+.settings-form .submit-btn {
+  margin-top: 32px;
+}
+
+.language-select {
+  padding: 10px 14px;
+  border: 1px solid #dce0d8;
+  background: #f9faf7;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+  color: #252e27;
+  cursor: pointer;
+}
+
+/* Toggle switch */
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  position: absolute;
+  z-index: 1;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: #dce0d8;
+  border-radius: 30px;
+  transition: background 200ms ease;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  bottom: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 200ms ease;
+}
+
+.switch input:checked + .slider {
+  background: #526b50;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+.switch input:focus-visible + .slider {
+  outline: 2px solid #70866e;
+  outline-offset: 3px;
+}
+
+/* Delete account */
+
+.danger-zone {
+  margin-top: 48px;
+  padding: 24px;
+  border: 1px solid #eccbc7;
+  border-radius: 8px;
+  background: #fff8f7;
+}
+
+.danger-zone h3 {
+  color: #b6443c;
+}
+
+.delete-account-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: 1px solid #c14b43;
+  background: transparent;
+  border-radius: 6px;
+  color: #c14b43;
+  transition:
+    background 200ms ease,
+    color 200ms ease;
+}
+
+.delete-account-btn:hover {
+  background: #c14b43;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .setting-item {
+    gap: 12px;
+  }
+}

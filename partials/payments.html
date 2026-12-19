@@ -1,0 +1,62 @@
+<section class="account-page hidden" id="payments">
+  <button type="button" class="back-btn">← Back to dashboard</button>
+
+  <div class="page-heading">
+    <span class="dashboard-caption">BILLING INFORMATION</span>
+    <h2>Payments</h2>
+    <p>Manage your payment method and billing history.</p>
+  </div>
+
+  <div class="current-plan">
+    <div>
+      <span>Payment method</span>
+      <h3 class="current-payment"></h3>
+    </div>
+
+    <span class="status-badge">Selected</span>
+  </div>
+
+  <form class="payment-form">
+    <fieldset class="payment">
+      <legend>Change payment method</legend>
+
+      <div class="payment-options">
+        <label class="payment-option">
+          <input type="radio" name="payment" value="card" required />
+          <span>Credit card</span>
+        </label>
+
+        <label class="payment-option">
+          <input type="radio" name="payment" value="paypal" required />
+          <span>PayPal</span>
+        </label>
+
+        <label class="payment-option">
+          <input type="radio" name="payment" value="cash" required />
+          <span>Cash</span>
+        </label>
+      </div>
+    </fieldset>
+
+    <button type="submit" class="submit-btn">
+      Update payment method <span>↗</span>
+    </button>
+
+    <p class="success-message" role="status"></p>
+  </form>
+
+  <div class="payment-history">
+    <h3>Payment history</h3>
+
+    <div class="history-header">
+      <span>Date</span>
+      <span>Plan</span>
+      <span>Amount</span>
+      <span>Status</span>
+    </div>
+
+    <ul class="history-list"></ul>
+
+    <p class="history-empty">No payments yet.</p>
+  </div>
+</section>

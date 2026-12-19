@@ -1,0 +1,102 @@
+<section class="registration hidden">
+  <div class="intro">
+    <span class="brand">NORTH / CLUB</span>
+    <h1>Become a member.</h1>
+    <p>Create your account and choose your payment method.</p>
+    <span class="intro-footer">YOUR NEXT CHAPTER — 2026</span>
+  </div>
+
+  <form class="registration-form" novalidate>
+    <h2>Create account</h2>
+    <p class="subtitle">Enter your personal information.</p>
+
+    <div class="field">
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Your username"
+        autocomplete="username"
+        minlength="3"
+        required
+      />
+      <span class="error-message username-error"></span>
+    </div>
+
+    <div class="field">
+      <label for="email">Email address</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="name@example.com"
+        autocomplete="email"
+        required
+      />
+      <span class="error-message email-error"></span>
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Minimum 8 characters"
+        autocomplete="new-password"
+        minlength="8"
+        required
+      />
+      <span class="error-message password-error"></span>
+    </div>
+
+    <div class="field">
+      <label for="confirm-password">Confirm password</label>
+      <input
+        type="password"
+        id="confirm-password"
+        name="confirmPassword"
+        placeholder="Repeat your password"
+        autocomplete="new-password"
+        required
+      />
+      <span class="error-message confirm-error"></span>
+    </div>
+
+    <fieldset class="payment">
+      <legend>Payment method</legend>
+
+      <div class="payment-options">
+        <label class="payment-option">
+          <input type="radio" name="payment" value="card" required />
+          <span>Credit card</span>
+        </label>
+
+        <label class="payment-option">
+          <input type="radio" name="payment" value="paypal" required />
+          <span>PayPal</span>
+        </label>
+
+        <label class="payment-option">
+          <input type="radio" name="payment" value="cash" required />
+          <span>Cash</span>
+        </label>
+      </div>
+
+      <span class="error-message payment-error"></span>
+    </fieldset>
+
+    <div class="agreement">
+      <label class="agreement-label">
+        <input type="checkbox" name="agreement" id="agreement" required />
+        <span>I agree to the terms and conditions.</span>
+      </label>
+      <span class="error-message agreement-error"></span>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      Create account <span>↗</span>
+    </button>
+  </form>
+</section>

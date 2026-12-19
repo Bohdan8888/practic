@@ -1,0 +1,49 @@
+.payment-history {
+  margin-top: 48px;
+}
+
+.payment-history h3 {
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.history-header,
+.history-item {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid #e0e4dc;
+  font-size: 14px;
+}
+
+.history-header {
+  background: #f4f6f0;
+  color: #858981;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history-empty {
+  padding: 32px;
+  text-align: center;
+  font-size: 14px;
+  color: #858981;
+}
+
+@media (max-width: 480px) {
+  .history-header,
+  .history-item {
+    font-size: 11px;
+    padding: 12px 6px;
+    gap: 6px;
+    overflow-wrap: anywhere;
+  }
+}

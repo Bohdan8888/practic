@@ -1,0 +1,74 @@
+<section class="account-page hidden" id="profile">
+  <button type="button" class="back-btn">← Back to dashboard</button>
+
+  <div class="page-heading">
+    <span class="dashboard-caption">PERSONAL INFORMATION</span>
+    <h2>My profile</h2>
+    <p>Manage your personal information.</p>
+  </div>
+
+  <div class="profile-preview">
+    <div class="profile-avatar"></div>
+
+    <div>
+      <h3 class="profile-name"></h3>
+      <p class="profile-email"></p>
+    </div>
+  </div>
+
+  <form class="profile-form" novalidate>
+    <div class="field">
+      <label for="profile-username">Username</label>
+      <input
+        type="text"
+        id="profile-username"
+        name="username"
+        placeholder="Your username"
+        autocomplete="username"
+      />
+      <span class="error-message profile-username-error"></span>
+    </div>
+
+    <div class="field">
+      <label for="profile-email">Email address</label>
+      <input
+        type="email"
+        id="profile-email"
+        name="email"
+        placeholder="name@example.com"
+        autocomplete="email"
+      />
+      <span class="error-message profile-email-error"></span>
+    </div>
+
+    <div class="field">
+      <label for="profile-phone">Phone number</label>
+      <input
+        type="tel"
+        id="profile-phone"
+        name="phone"
+        placeholder="+380 XX XXX XX XX"
+        autocomplete="tel"
+      />
+      <span class="error-message profile-phone-error"></span>
+    </div>
+
+    <div class="field">
+      <label for="profile-city">City</label>
+      <input
+        type="text"
+        id="profile-city"
+        name="city"
+        placeholder="Your city"
+        autocomplete="address-level2"
+      />
+      <span class="error-message profile-city-error"></span>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      Save changes <span>↗</span>
+    </button>
+
+    <p class="success-message" role="status"></p>
+  </form>
+</section>

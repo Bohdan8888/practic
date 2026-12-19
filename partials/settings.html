@@ -1,0 +1,79 @@
+<section class="account-page hidden" id="settings">
+  <button type="button" class="back-btn">← Back to dashboard</button>
+
+  <div class="page-heading">
+    <span class="dashboard-caption">ACCOUNT PREFERENCES</span>
+    <h2>Settings</h2>
+    <p>Customize your experience.</p>
+  </div>
+
+  <form class="settings-form">
+    <div class="setting-item">
+      <div>
+        <h3>Dark mode</h3>
+        <p>Switch between light and dark appearance.</p>
+      </div>
+
+      <label class="switch">
+        <input type="checkbox" name="darkMode" aria-label="Dark mode" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="setting-item">
+      <div>
+        <h3>Email notifications</h3>
+        <p>Receive updates about your account.</p>
+      </div>
+
+      <label class="switch">
+        <input
+          type="checkbox"
+          name="notifications"
+          aria-label="Email notifications"
+          checked
+        />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="setting-item">
+      <div>
+        <h3>Newsletter</h3>
+        <p>Receive news and special offers.</p>
+      </div>
+
+      <label class="switch">
+        <input type="checkbox" name="newsletter" aria-label="Newsletter" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="setting-item">
+      <div>
+        <h3>Language</h3>
+        <p>Choose your preferred language.</p>
+      </div>
+
+      <select name="language" class="language-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="uk">Українська</option>
+      </select>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      Save settings <span>↗</span>
+    </button>
+
+    <p class="success-message" role="status"></p>
+  </form>
+
+  <div class="danger-zone">
+    <h3>Delete account</h3>
+    <p>Permanently remove your account and all associated data.</p>
+
+    <button type="button" class="delete-account-btn">
+      Delete account
+    </button>
+  </div>
+</section>
