@@ -224,6 +224,10 @@ button {
   background: #edf2e9;
   border-color: #70866e;
 }
+.payment-options.invalid .payment-option {
+  border-color: #c14b43;
+  background: #fff8f7;
+}
 
 input[type="radio"],
 input[type="checkbox"] {
@@ -246,6 +250,14 @@ input[type="checkbox"] {
   color: #62695e;
   cursor: pointer;
   margin-bottom: 7px;
+}
+.agreement-label.invalid {
+  color: #c14b43;
+}
+
+.agreement-label.invalid input {
+  outline: 1px solid #c14b43;
+  outline-offset: 2px;
 }
 
 /* Submit button */
